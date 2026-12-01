@@ -403,6 +403,7 @@
    "title": "Banco Meridian",
    "subtitle": "Alertas SMS",
    "kind": "readonly",
+   "contactId": "banco",
    "unlocked": true,
    "unread": 2,
    "history": [
@@ -644,6 +645,7 @@
  "notes": [
   {
    "id": "caja",
+   "edited": "ayer 23:12",
    "title": "Caja Fuerte",
    "pin": "1409",
    "puzzleId": "pin",
@@ -651,31 +653,40 @@
   },
   {
    "id": "pendientes",
+   "checklist": true,
+   "edited": "ayer 18:32",
    "title": "Pendientes",
    "body": "— Llamar a Mateo (NO desde el móvil de la redacción)\n— Domingo: cumple de mamá. Comprar tarta.\n— Ricardo: cuadrar portada del 14\n— Reunión M.S. · 23:30 · Café Andén · mesa de siempre\n— Cambiar de móvil. Otra vez."
   },
   {
    "id": "compra",
+   "checklist": true,
+   "edited": "hace 2 días 19:05",
    "title": "Lista de la compra",
-   "body": "Leche · pilas AA para la grabadora · café en grano · tarta de manzana · bolsas de basura · recordar: la mochila sigue en la consigna, revisar si caduca la tarjeta."
+   "body": "— Leche\n— Pilas AA para la grabadora\n— Café en grano (el bueno)\n— Tarta de manzana\n— Bolsas de basura\n\nRecordar: la mochila sigue en la consigna. Revisar si caduca la tarjeta."
   },
   {
    "id": "titular",
+   "edited": "ayer 17:50",
    "title": "Borrador · titular",
    "body": "VÉRTICE ESPÍA A 41 PERSONAS SIN AUTORIZACIÓN JUDICIAL\n\nEntradilla: Una empresa de seguridad privada habría interceptado las comunicaciones de periodistas, jueces y un candidato durante tres años.\n\nFALTA: fuente documental. M.S. promete el Archivo Cero. Pedir a Ricardo abogado de guardia."
   },
   {
    "id": "recordatorios",
+   "checklist": true,
+   "edited": "hace 3 días 10:20",
    "title": "Recordatorios",
    "body": "— ITV del coche (caduca el 20)\n— Pagar recibo de la luz (Meridian)\n— Llamar a Anselmo por el grifo\n— Dentista, jueves 17:00\n— Sacar dinero para el regalo de mamá"
   },
   {
    "id": "ideas",
+   "edited": "hace 4 días 23:41",
    "title": "Ideas de reportaje",
    "body": "• Las Eras: antes eran huertas. Ahora, naves, vallas y un último tren a las 03:20.\n• Los guardias de seguridad que cobran en B.\n• La cafetería del andén 3: ¿quién la usa a las tres de la madrugada?\n• Una crónica sobre las luciérnagas que quedan en el parque. (Esto es solo para mí.)"
   },
   {
    "id": "cumple",
+   "edited": "hace 5 días 08:15",
    "title": "Cumple de mamá",
    "body": "Domingo, comida a las 14:30. Regalo: bufanda azul (Elena paga la mitad). Llevar tarta de la pastelería de abajo si la de mamá se quema (se quema siempre)."
   },
@@ -698,61 +709,97 @@
  "images": [
   {
    "id": "ticket_cafe",
+   "file": "IMG_20271112_2214.jpg",
+   "when": "vie 12 nov · 22:14",
+   "where": "Madrid Norte · Pixel 7",
    "title": "Ticket · Café Andén",
    "caption": "Ticket de cafetería encontrado en la galería. Fíjate en cada hora y en la mesa."
   },
   {
    "id": "foto_anden",
+   "file": "IMG_20271113_0314.jpg",
+   "when": "sáb 13 nov · 03:14",
+   "where": "Estación Norte, andén 3",
    "title": "Andén 3 · 03:14",
    "caption": "Foto tomada a las 03:14. El reloj del andén marca la hora exacta."
   },
   {
    "id": "foto_clara",
+   "file": "IMG_20271106_1432.jpg",
+   "when": "sáb 6 nov · 14:32",
+   "where": "Casa de mamá",
    "title": "Clara y Elena",
    "caption": "Cumpleaños de su madre. Último selfie compartido."
   },
   {
    "id": "captura_sombra",
+   "file": "Screenshot_20271113_0534.png",
+   "when": "sáb 13 nov · 05:34",
+   "where": "Captura de pantalla",
    "title": "Captura · Tracker V4.2",
    "caption": "Captura de pantalla del sistema de rastreo de Vértice."
   },
   {
    "id": "doc_contrato",
+   "file": "SCAN_0001.jpg",
+   "when": "sáb 13 nov · 06:01",
+   "where": "Recibido vía Mateo Soler",
    "title": "Contrato · Archivo Cero (parcial)",
    "caption": "Página 1 del expediente. Partes tachadas."
   },
   {
    "id": "factura_almacen",
+   "file": "FACT_2024-0731.jpg",
+   "when": "sáb 13 nov · 06:09",
+   "where": "Recibido vía Mateo Soler",
    "title": "Factura · Logística Norte",
    "caption": "Factura de alquiler de naves enviada por Mateo."
   },
   {
    "id": "mapa_antenas",
+   "file": "antenas_ping_0314.png",
+   "when": "sáb 13 nov · 06:03",
+   "where": "Recibido vía Elena (Pablo)",
    "title": "Mapa de antenas",
    "caption": "Triangulación histórica del móvil de Clara. Cada celda 80×60 m."
   },
   {
    "id": "plano_sectores",
+   "file": "plano_Las_Eras.jpg",
+   "when": "sáb 13 nov · 06:14",
+   "where": "Interceptado · canal V-OPS",
    "title": "Plano de sectores · Las Eras",
    "caption": "Plano municipal del polígono, mismo cuadrante que cartografía de telefonía."
   },
   {
    "id": "horarios_tren",
+   "file": "Screenshot_20271112_2031.png",
+   "when": "vie 12 nov · 20:31",
+   "where": "Captura de pantalla",
    "title": "Captura · Cercanías nocturnos",
    "caption": "Horarios de la estación. «Las Eras» está subrayado a mano."
   },
   {
    "id": "pizarra_redaccion",
+   "file": "IMG_20271112_1752.jpg",
+   "when": "vie 12 nov · 17:52",
+   "where": "Redacción de El Faro",
    "title": "Pizarra de la redacción",
    "caption": "Foto del viernes por la tarde. «Vértice — Clara — lo gordo»."
   },
   {
    "id": "postit",
+   "file": "IMG_20271110_0941.jpg",
+   "when": "mié 10 nov · 09:41",
+   "where": "Piso de Clara",
    "title": "Post-it",
    "caption": "Recordatorios personales de Clara."
   },
   {
    "id": "plano_almacen",
+   "file": "nave12_planta.png",
+   "when": "sáb 13 nov · 06:50",
+   "where": "Enviado por Clara · terminal de emergencia",
    "title": "Plano de la nave 12",
    "caption": "Planta con cámaras, rondas y salidas."
   }

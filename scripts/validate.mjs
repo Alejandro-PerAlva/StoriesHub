@@ -24,6 +24,7 @@ chapters.forEach((ch, ci) => {
       case 'choice': chk('chat', n.chatId, w(id)); if (n.options.length < 2 || n.options.length > 4) err(`${w(id)}: opciones ≠ 2-4`); n.options.forEach(o => { need(o.next); const t = ch.nodes[o.next]; if (t && !(t.type === 'message' && t.senderId !== 'me')) err(`${w(id)}: la opción «${o.text.slice(0, 30)}…» no recibe reacción específica`) }); break
       case 'condition': need(n.then); need(n.else); break
       case 'waitFor': need(n.next); chk('chat', n.chatId, w(id)); break
+      case 'ambient': need(n.next); chk('chat', n.chatId, w(id)); chk('char', n.senderId, w(id)); break
       case 'unlockChat': need(n.next); chk('chat', n.chatId, w(id)); break
       case 'unlockGallery': need(n.next); chk('image', n.imageId, w(id)); break
       case 'unlockNote': need(n.next); chk('note', n.noteId, w(id)); break

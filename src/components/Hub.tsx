@@ -34,7 +34,7 @@ function RouteMap({ meta, save, onPick }: { meta: StoryMeta; save: SaveFile; onP
   )
   return (
     <div>
-      <div className="overflow-x-auto"><svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} className="min-w-[700px]">
+      <div className="overflow-x-auto"><svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ width: W, height: H, maxWidth: 'none' }}>
         {l1.map((n, i) => <path key={n.route} d={`M${X[0] + 150} ${(leafY(0) + leafY(7)) / 2} C ${X[0] + 165} ${(leafY(0) + leafY(7)) / 2}, ${X[1] - 15} ${n.y}, ${X[1]} ${n.y}`} stroke="#3f3f46" fill="none" />)}
         {l2.map((n, i) => <path key={n.route} d={`M${X[1] + 150} ${l1[Math.floor(i / 2)].y} C ${X[1] + 165} ${l1[Math.floor(i / 2)].y}, ${X[2] - 15} ${n.y}, ${X[2]} ${n.y}`} stroke="#3f3f46" fill="none" />)}
         {CODES.map((c, i) => <path key={c} d={`M${X[2] + 150} ${l2[Math.floor(i / 2)].y} C ${X[2] + 165} ${l2[Math.floor(i / 2)].y}, ${X[3] - 15} ${leafY(i)}, ${X[3]} ${leafY(i)}`} stroke="#3f3f46" fill="none" />)}

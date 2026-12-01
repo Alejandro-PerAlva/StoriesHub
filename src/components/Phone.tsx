@@ -1,8 +1,8 @@
 import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore } from 'react'
-import { MessageCircle, Image as ImageIcon, StickyNote, Users, Wrench, Settings as Cog, Signal, Wifi, BatteryLow, Battery, Lock, Mic, Play, Square, ArrowLeft, Bell, Eye, ShieldAlert, X, PhoneIncoming, PhoneOutgoing, PhoneMissed, ChevronDown, Search, Home as HomeIcon } from 'lucide-react'
+import { MessageCircle, Image as ImageIcon, StickyNote, Users, Wrench, Settings as Cog, Signal, Wifi, BatteryLow, Battery, Lock, Mic, Play, Square, ArrowLeft, Bell, Eye, ShieldAlert, X, PhoneIncoming, PhoneOutgoing, PhoneMissed, ChevronDown, Search, Home as HomeIcon, Volume2, VolumeX, Phone as PhoneIcon, PhoneOff, Check } from 'lucide-react'
 import type { AppId, Engine } from '../engine/engine'
 import type { Msg, Settings } from '../engine/types'
-import { playVoiceNote, stopVoiceNote, setSound } from '../engine/audio'
+import { playVoiceNote, stopVoiceNote, setSound, sfx } from '../engine/audio'
 import { Avatar, ImageView, Wallpaper } from './Svgs'
 import ZoomViewer from './ZoomViewer'
 import { PuzzleById } from '../puzzles/Puzzles'
@@ -10,15 +10,17 @@ import { PuzzleById } from '../puzzles/Puzzles'
 function useEngine(e: Engine) { useSyncExternalStore(e.subscribe, e.getVersion) }
 
 /* ---------- barra de estado (persistente) ---------- */
-function StatusBar({ e }: { e: Engine }) {
+function StatusBar({ e, settings, setSettings }: { e: Engine; settings: Settings; setSettings: (s: Settings) => void }) {
   const { time, battery } = e.run
+  const sg = e.run.signal
   const low = battery <= 15
   return (
-    <div className="absolute top-0 inset-x-0 z-[65] h-9 px-6 flex items-center justify-between text-[12px] font-semibold pointer-events-none">
+    <div className="absolute top-0 inset-x-0 z-[69] h-9 px-6 flex items-center justify-between text-[12px] font-semibold pointer-events-none">
       <span>{time}</span>
       <span className="hidden sm:block absolute left-1/2 -translate-x-1/2 top-1.5 w-24 h-6 rounded-full bg-black" />
       <span className="flex items-center gap-1.5">
-        <span className="text-[10px] font-bold">5G</span><Signal size={13} /><Wifi size={13} />
+        <button aria-label="Sonido" onClick={() => setSettings({ ...settings, sound: !settings.sound })} className="pointer-events-auto active:scale-90 text-zinc-300">{settings.sound ? <Volume2 size={13} /> : <VolumeX size={13} className="text-amber-400" />}</button>
+        <span className={`text-[10px] font-bold ${sg === 'Sin servicio' ? 'text-red-400' : ''}`}>{sg === 'Sin servicio' ? 'Sin servicio' : sg}</span><Signal size={13} className={sg === 'Sin servicio' ? 'text-red-400' : ''} />{sg === '5G' && <Wifi size={13} />}
         <span className={`flex items-center gap-0.5 ${low ? 'text-red-400' : ''}`}>{low ? <BatteryLow size={16} /> : <Battery size={16} />}{battery}%</span>
       </span>
     </div>
@@ -85,13 +87,13 @@ function ChatList({ e, open }: { e: Engine; open: (id: string) => void }) {
         const typing = e.typing?.chatId === c.id
         const inter = c.kind === 'intercepted'
         return (
-          <button key={c.id} onClick={() => open(c.id)} className={`w-full flex items-center gap-3 px-4 py-3 text-left border-b border-zinc-900 active:bg-zinc-900 ${inter ? 'font-mono bg-emerald-950/20' : ''}`}>
+          <button key={c.id} onClick={() => open(c.id)} className={`w-full flex items-center gap-3 px-4 py-3 text-left border-b border-zinc-900 active:bg-zinc-900 active:scale-[.99] transition ${inter ? 'font-mono bg-emerald-950/20' : ''}`}>
             {ch ? <Avatar id={ch.id} name={ch.name} color={ch.color} size={46} /> :
               <span className={`w-[46px] h-[46px] rounded-full flex items-center justify-center shrink-0 ${inter ? 'bg-black border border-emerald-600 text-emerald-400' : 'bg-zinc-800'}`}>{inter ? <Eye size={20} /> : <Users size={20} />}</span>}
             <span className="flex-1 min-w-0">
               <span className="flex justify-between"><span className={`font-semibold truncate ${inter ? 'text-emerald-400' : ''}`}>{c.title}</span><span className="text-[11px] text-zinc-500">{last?.t}</span></span>
               <span className="flex items-center justify-between gap-2">
-                <span className={`text-[13px] truncate ${typing ? 'text-emerald-400 italic' : 'text-zinc-400'}`}>{typing ? 'escribiendo…' : last ? (last.audioId ? '🎙 Nota de voz' : last.imageId ? '📷 Imagen' : last.text) : c.subtitle}</span>
+                <span className={`text-[13px] truncate ${typing ? 'text-emerald-400 font-semibold italic' : 'text-zinc-400'}`}>{typing ? 'escribiendo…' : last ? (last.audioId ? '🎙 Nota de voz' : last.imageId ? '📷 Imagen' : last.text) : c.subtitle}</span>
                 {!!unread[c.id] && <span className="min-w-5 h-5 px-1.5 rounded-full bg-emerald-500 text-black text-[11px] font-bold flex items-center justify-center">{unread[c.id]}</span>}
               </span>
             </span>
@@ -124,6 +126,8 @@ function Bubble({ e, m, chatKind, zoom }: { e: Engine; m: Msg; chatKind: string;
   )
 }
 
+const photoInfo = (e: Engine, id: string) => { const i = e.meta.images.find(x => x.id === id); return i?.file ? `${i.file} · ${i.when} · ${i.where}` : undefined }
+
 function ChatView({ e, id, back }: { e: Engine; id: string; back: () => void }) {
   const c = e.meta.chats.find(x => x.id === id)!
   const ms = e.run.messages[id] ?? []
@@ -140,7 +144,7 @@ function ChatView({ e, id, back }: { e: Engine; id: string; back: () => void }) 
   useLayoutEffect(() => { toBottom(false) }, [])
   useEffect(() => {
     const grew = ms.length - prevLen.current; prevLen.current = ms.length
-    if (atBottom.current) toBottom()
+    if (atBottom.current) toBottom(!choice && !waiting)
     else if (grew > 0 && ms[ms.length - 1]?.from !== 'me') setPend(p => p + grew)
   }, [ms.length, !!typing, !!choice, !!waiting])
   const onScroll = () => {
@@ -154,7 +158,7 @@ function ChatView({ e, id, back }: { e: Engine; id: string; back: () => void }) 
         <button onClick={back} className="p-1"><ArrowLeft size={20} /></button>
         {ch ? <Avatar id={ch.id} name={ch.name} color={ch.color} size={34} /> : <span className="w-[34px] h-[34px] rounded-full bg-zinc-800 flex items-center justify-center">{inter ? <Eye size={16} className="text-emerald-400" /> : <Users size={16} />}</span>}
         <div className="min-w-0"><div className={`font-semibold text-sm truncate ${inter ? 'font-mono text-emerald-400' : ''}`}>{c.title}</div>
-          <div className="text-[11px] text-zinc-500 truncate">{typing ? 'escribiendo…' : ch ? e.statusOf(ch.id) : c.subtitle}</div></div>
+          <div className="text-[11px] text-zinc-500 truncate">{typing ? 'escribiendo…' : ch ? e.presenceOf(ch.id) : c.subtitle}</div></div>
       </div>
       {inter && <div className="px-3 py-1 text-[10px] font-mono text-emerald-500 bg-emerald-950/40 flex items-center gap-1"><ShieldAlert size={11} /> CANAL INTERCEPTADO · SOLO LECTURA</div>}
       <div ref={box} onScroll={onScroll} className="flex-1 scroll-y px-3 py-3 space-y-1.5">
@@ -164,8 +168,8 @@ function ChatView({ e, id, back }: { e: Engine; id: string; back: () => void }) 
       {pend > 0 && <button onClick={() => { toBottom(); setPend(0) }} className="absolute right-3 bottom-24 z-10 px-3 py-1.5 rounded-full bg-emerald-600 text-xs font-semibold shadow-lg flex items-center gap-1"><ChevronDown size={14} /> Nuevos mensajes ({pend})</button>}
       <div className="border-t border-zinc-800 p-2 pb-1 bg-zinc-950">
         {choice ? (
-          <div className="space-y-1.5 pop">
-            {choice.options.map((o, i) => <button key={i} onClick={() => { atBottom.current = true; e.choose(i) }} className="w-full text-left px-3 py-2.5 rounded-xl bg-emerald-800/50 border border-emerald-600 text-[13px] active:bg-emerald-700">{o.text}</button>)}
+          <div className="space-y-1.5 pop max-h-[46dvh] overflow-y-auto">
+            {choice.options.map((o, i) => <button key={i} onClick={() => { atBottom.current = true; e.choose(i) }} className="w-full text-left px-3 py-3 min-h-[44px] rounded-xl bg-emerald-800/50 active:scale-[.98] border border-emerald-600 text-[13px] active:bg-emerald-700">{o.text}</button>)}
           </div>
         ) : waiting ? (
           <div className="text-[12px] text-amber-300 py-2 px-2 flex items-center gap-2"><Search size={14} className="shrink-0" /> {waiting.hint ?? 'Investiga el teléfono para desbloquear nuevas respuestas.'}</div>
@@ -175,7 +179,7 @@ function ChatView({ e, id, back }: { e: Engine; id: string; back: () => void }) 
           </div>
         )}
       </div>
-      {zoom && <ZoomViewer id={zoom} title={e.meta.images.find(i => i.id === zoom)?.title ?? ''} caption={e.meta.images.find(i => i.id === zoom)?.caption} onClose={() => setZoom(null)} />}
+      {zoom && <ZoomViewer id={zoom} title={e.meta.images.find(i => i.id === zoom)?.title ?? ''} caption={e.meta.images.find(i => i.id === zoom)?.caption} info={photoInfo(e, zoom)} onClose={() => setZoom(null)} />}
     </div>
   )
 }
@@ -195,12 +199,33 @@ function Photos({ e }: { e: Engine }) {
           </button>
         ))}
       </div>
-      {sel && <ZoomViewer id={sel} title={e.meta.images.find(i => i.id === sel)!.title} caption={e.meta.images.find(i => i.id === sel)!.caption} onClose={() => setSel(null)} />}
+      {sel && <ZoomViewer id={sel} title={e.meta.images.find(i => i.id === sel)!.title} caption={e.meta.images.find(i => i.id === sel)!.caption} info={photoInfo(e, sel)} onClose={() => setSel(null)} />}
     </div>
   )
 }
 
 /* ---------- Notas ---------- */
+function NoteBody({ e, note }: { e: Engine; note: { id: string; body: string; checklist?: boolean } }) {
+  const key = `foundphone.checks.${e.meta.id}.${note.id}`
+  const [checks, setChecks] = useState<Record<number, boolean>>(() => { try { return JSON.parse(localStorage.getItem(key) || '{}') } catch { return {} } })
+  const toggle = (i: number) => { const n = { ...checks, [i]: !checks[i] }; setChecks(n); sfx.key(); try { localStorage.setItem(key, JSON.stringify(n)) } catch { /* */ } }
+  const lines = note.body.split('\n')
+  return (
+    <div className="text-[14px] leading-relaxed text-zinc-200 space-y-1">
+      {lines.map((l, i) => {
+        const m = note.checklist && /^(—|•|-)\s?(.*)/.exec(l)
+        if (!m) return <div key={i} className="whitespace-pre-wrap min-h-[1em]">{l}</div>
+        return (
+          <button key={i} onClick={() => toggle(i)} className="w-full text-left flex gap-2 items-start active:scale-[.99]">
+            <span className={`mt-1 w-4 h-4 rounded border shrink-0 flex items-center justify-center ${checks[i] ? 'bg-amber-400 border-amber-400 text-black' : 'border-zinc-500'}`}>{checks[i] && <Check size={12} />}</span>
+            <span className={checks[i] ? 'line-through text-zinc-500' : ''}>{m[2]}</span>
+          </button>
+        )
+      })}
+    </div>
+  )
+}
+
 function Notes({ e, openPuzzle }: { e: Engine; openPuzzle: (id: string) => void }) {
   const [sel, setSel] = useState<string | null>(null)
   const notes = e.run.notes.map(id => e.meta.notes.find(n => n.id === id)!).filter(Boolean)
@@ -208,8 +233,9 @@ function Notes({ e, openPuzzle }: { e: Engine; openPuzzle: (id: string) => void 
   if (open) return (
     <div className="flex-1 scroll-y px-4 pt-3 pb-8">
       <button onClick={() => setSel(null)} className="flex items-center gap-1 text-amber-400 text-sm mb-3"><ArrowLeft size={16} /> Notas</button>
-      <h2 className="text-xl font-bold text-amber-200 mb-2">{open.title}</h2>
-      <div className="whitespace-pre-wrap text-[14px] leading-relaxed text-zinc-200">{open.body}</div>
+      <h2 className="text-xl font-bold text-amber-200 mb-1">{open.title}</h2>
+      {open.edited && <div className="text-[11px] text-zinc-500 mb-3">Última edición: {open.edited}</div>}
+      <NoteBody e={e} note={open} />
     </div>
   )
   return (
@@ -231,7 +257,7 @@ function Notes({ e, openPuzzle }: { e: Engine; openPuzzle: (id: string) => void 
 }
 
 /* ---------- Contactos / Teléfono ---------- */
-function Contacts({ e }: { e: Engine }) {
+function Contacts({ e, onCall }: { e: Engine; onCall: (who: string) => void }) {
   const [tab, setTab] = useState<'contacts' | 'recent'>('recent')
   const [sel, setSel] = useState<string | null>(null)
   const key = `foundphone.pnotes.${e.meta.id}`
@@ -244,7 +270,8 @@ function Contacts({ e }: { e: Engine }) {
     <div className="flex-1 scroll-y px-4 pt-3 pb-8">
       <button onClick={() => setSel(null)} className="flex items-center gap-1 text-emerald-400 text-sm mb-3"><ArrowLeft size={16} /> Contactos</button>
       <div className="flex flex-col items-center"><Avatar id={c.id} name={c.name} color={c.color} size={96} /><h2 className="mt-3 text-xl font-bold">{c.name}</h2><div className="text-sm text-zinc-400">{c.role}</div></div>
-      <div className="mt-4 rounded-xl bg-zinc-900 p-3 text-sm"><div className="text-[11px] uppercase tracking-wide text-zinc-500 mb-1">Estado</div>{e.statusOf(c.id)}</div>
+      <button onClick={() => onCall(c.id)} className="mt-4 w-full py-2.5 rounded-xl bg-emerald-700 active:scale-95 flex items-center justify-center gap-2 text-sm font-semibold"><PhoneIcon size={16} /> Llamar</button>
+      <div className="mt-3 rounded-xl bg-zinc-900 p-3 text-sm"><div className="text-[11px] uppercase tracking-wide text-zinc-500 mb-1">Estado</div>{e.statusOf(c.id)} · {e.presenceOf(c.id)}</div>
       <div className="mt-3 rounded-xl bg-zinc-900 p-3 text-sm text-zinc-300"><div className="text-[11px] uppercase tracking-wide text-zinc-500 mb-1">Ficha</div>{c.bio}</div>
       <div className="mt-3"><div className="text-[11px] uppercase tracking-wide text-zinc-500 mb-1">Mis notas</div>
         <textarea value={all[c.id] ?? ''} onChange={ev => save(c.id, ev.target.value)} placeholder="Anota sospechas, contradicciones, pistas…" className="w-full h-28 rounded-xl bg-zinc-900 border border-zinc-800 p-3 text-sm" /></div>
@@ -265,11 +292,11 @@ function Contacts({ e }: { e: Engine }) {
         )) : e.meta.calls.map((cl, i) => {
           const Icon = cl.dir === 'in' ? PhoneIncoming : cl.dir === 'out' ? PhoneOutgoing : PhoneMissed
           return (
-            <div key={i} className="flex items-center gap-3 px-4 py-3 border-b border-zinc-900">
+            <button key={i} onClick={() => onCall(cl.who)} className="w-full text-left flex items-center gap-3 px-4 py-3 border-b border-zinc-900 active:bg-zinc-900">
               <Icon size={18} className={cl.dir === 'missed' ? 'text-red-400' : cl.dir === 'in' ? 'text-emerald-400' : 'text-sky-400'} />
               <span className="flex-1"><span className={`block font-semibold ${cl.dir === 'missed' ? 'text-red-300' : ''}`}>{nm(cl.who)}</span><span className="block text-[12px] text-zinc-500">{cl.dir === 'missed' ? 'Llamada perdida' : cl.dir === 'in' ? 'Entrante' : 'Saliente'}{cl.dur ? ` · ${cl.dur}` : ''}</span></span>
               <span className="text-right text-[11px] text-zinc-500">{cl.when}<br />{cl.t}</span>
-            </div>
+            </button>
           )
         })}
       </div>
@@ -359,6 +386,66 @@ function DevInspector({ e }: { e: Engine }) {
   )
 }
 
+/* ---------- Llamadas ---------- */
+function callOutcome(e: Engine, who: string): [string, string] {
+  switch (who) {
+    case 'mateo': return e.run.signal === 'Sin servicio' ? ['Sin cobertura', 'La llamada no se ha podido completar.'] : ['Ha colgado', 'Mateo rechaza la llamada. Te llega un mensaje: «No llames. Escribe, por favor.»']
+    case 'elena': return ['Buzón de voz', '«Soy Elena. No puedo coger el teléfono. Deja un mensaje o escribe, que es más rápido.»']
+    case 'mama': return ['No contesta', 'Suena seis veces y se corta. Quizá es mejor así.']
+    case 'lucia': return ['Buzón de voz', '«Hola, soy Lucía. Si es por trabajo, escribid a la redacción.»']
+    case 'sombra': return ['Llamada bloqueada por la red', 'Este número no admite llamadas entrantes.']
+    case 'clara': return ['Sin conexión', 'Terminal de emergencia: solo mensajes de texto.']
+    default: return ['No contesta', '']
+  }
+}
+function CallScreen({ e, who, end }: { e: Engine; who: string; end: () => void }) {
+  const ch = e.meta.characters.find(c => c.id === who)
+  const [stage, setStage] = useState<'dial' | 'res'>('dial')
+  useEffect(() => { sfx.call(); const t = setTimeout(() => { setStage('res'); sfx.fail() }, 3000); return () => clearTimeout(t) }, [])
+  const [st, line] = callOutcome(e, who)
+  return (
+    <div className="absolute inset-0 z-[72] bg-gradient-to-b from-zinc-900 to-black flex flex-col items-center pt-24 pop">
+      {ch && <Avatar id={ch.id} name={ch.name} color={ch.color} size={96} />}
+      <div className="mt-4 text-2xl font-semibold">{ch?.name ?? who}</div>
+      <div className={`mt-1 text-sm ${stage === 'dial' ? 'text-zinc-400 animate-pulse' : 'text-amber-300'}`}>{stage === 'dial' ? 'Llamando…' : st}</div>
+      {stage === 'res' && line && <p className="mt-4 px-10 text-center text-[13px] text-zinc-300">{line}</p>}
+      <button onClick={end} aria-label="Colgar" className="mt-auto mb-16 w-16 h-16 rounded-full bg-red-600 active:scale-90 flex items-center justify-center"><PhoneOff size={26} /></button>
+    </div>
+  )
+}
+
+/* ---------- Pantalla de bloqueo ---------- */
+function LockScreen({ e, unlock }: { e: Engine; unlock: () => void }) {
+  const [out, setOut] = useState(false)
+  const rows: { title: string; text: string }[] = []
+  if (e.run.chapter === 1) rows.push({ title: 'Llamada perdida · Mamá', text: '01:09 · 3 llamadas perdidas' })
+  for (const c of e.meta.chats) {
+    const n = e.run.unread[c.id]; if (!n || !e.run.unlockedChats.includes(c.id)) continue
+    const last = (e.run.messages[c.id] ?? []).filter(m => !m.system).slice(-1)[0]
+    if (last) rows.push({ title: `${c.title}${n > 1 ? ` (${n})` : ''}`, text: last.audioId ? '🎙 Nota de voz' : last.text })
+  }
+  const go = () => { setOut(true); setTimeout(unlock, 330) }
+  return (
+    <div onClick={go} className={`absolute inset-0 z-[68] flex flex-col items-center text-center cursor-pointer lockin ${out ? 'slideup' : ''}`}>
+      <Wallpaper />
+      <div className="relative pt-20 w-full px-5 flex-1 flex flex-col items-center">
+        <div className="text-[13px] text-zinc-300 tracking-wide">Sábado, 13 de noviembre</div>
+        <div className="text-[84px] leading-none font-thin mt-1">{e.run.time}</div>
+        <div className="mt-8 w-full space-y-2 text-left">
+          {rows.slice(0, 2).map((r, i) => (
+            <div key={i} className="rounded-2xl bg-black/45 backdrop-blur border border-white/10 px-4 py-2.5 pop">
+              <div className="text-[11px] font-semibold text-zinc-300 flex items-center gap-1"><Bell size={11} /> {r.title}</div>
+              <div className="text-[13px] text-white truncate">{r.text}</div>
+            </div>
+          ))}
+          {!rows.length && <div className="text-center text-xs text-zinc-400">Sin notificaciones recientes</div>}
+        </div>
+        <div className="mt-auto mb-10 text-xs text-zinc-300 animate-pulse">Toca o desliza para desbloquear</div>
+      </div>
+    </div>
+  )
+}
+
 /* ---------- Teléfono / SO ---------- */
 const APPS: { id: AppId; label: string; Icon: typeof MessageCircle; bg: string }[] = [
   { id: 'messages', label: 'Mensajes', Icon: MessageCircle, bg: 'from-emerald-400 to-emerald-700' },
@@ -374,6 +461,11 @@ export default function Phone({ engine: e, settings, setSettings, exit }: { engi
   const [app, setApp] = useState<AppId | null>(null)
   const [chat, setChat] = useState<string | null>(null)
   const [puzzle, setPuzzle] = useState<string | null>(null)
+  const [calling, setCalling] = useState<string | null>(null)
+  const [locked, setLocked] = useState(true)
+  const [vib, setVib] = useState(false)
+  useEffect(() => { if (e.session > 0) { setLocked(true); setApp(null); setChat(null) } }, [e.session])
+  useEffect(() => { if (e.shake > 0) { setVib(true); const t = setTimeout(() => setVib(false), 480); return () => clearTimeout(t) } }, [e.shake])
   useEffect(() => { setSound(settings.sound) }, [settings.sound])
   useEffect(() => { e.setView({ app, chatId: app === 'messages' ? chat : null }) }, [app, chat])
   useEffect(() => () => stopVoiceNote(), [])
@@ -384,9 +476,9 @@ export default function Phone({ engine: e, settings, setSettings, exit }: { engi
   const [d, setD] = useState(() => new Date())
   useEffect(() => { const t = setInterval(() => setD(new Date()), 30000); return () => clearInterval(t) }, [])
   return (
-    <div className="w-full h-[100dvh] sm:w-[390px] sm:h-[820px] sm:max-h-[94dvh] sm:rounded-[46px] sm:border-[10px] sm:border-zinc-800 sm:shadow-[0_0_80px_rgba(16,185,129,.12)] relative overflow-hidden bg-zinc-950 flex flex-col text-zinc-100">
-      <StatusBar e={e} />
-      <Banners e={e} go={go} />
+    <div className={`w-full h-[100dvh] sm:w-[390px] sm:h-[820px] sm:max-h-[94dvh] sm:rounded-[46px] sm:border-[10px] sm:border-zinc-800 sm:shadow-[0_0_80px_rgba(16,185,129,.12)] relative overflow-hidden bg-zinc-950 flex flex-col text-zinc-100 ${vib ? 'vib' : ''}`}>
+      <StatusBar e={e} settings={settings} setSettings={setSettings} />
+      {!locked && <Banners e={e} go={go} />}
       <div className="flex-1 flex flex-col min-h-0 relative">
         {app === null ? (
           <div className="absolute inset-0 homein">
@@ -422,13 +514,15 @@ export default function Phone({ engine: e, settings, setSettings, exit }: { engi
             {app === 'messages' && (chat ? <ChatView e={e} id={chat} back={() => setChat(null)} /> : <ChatList e={e} open={setChat} />)}
             {app === 'photos' && <Photos e={e} />}
             {app === 'notes' && <Notes e={e} openPuzzle={setPuzzle} />}
-            {app === 'contacts' && <Contacts e={e} />}
+            {app === 'contacts' && <Contacts e={e} onCall={setCalling} />}
             {app === 'tools' && <Tools e={e} openPuzzle={setPuzzle} />}
             {app === 'settings' && <SettingsApp e={e} settings={settings} setSettings={setSettings} exit={exit} />}
           </div>
         )}
       </div>
       <button aria-label="Inicio" onClick={home} className="h-6 shrink-0 w-full flex items-center justify-center z-[75] bg-transparent"><span className="block w-32 h-1.5 rounded-full bg-white/70" /></button>
+      {calling && <CallScreen e={e} who={calling} end={() => setCalling(null)} />}
+      {locked && <LockScreen e={e} unlock={() => setLocked(false)} />}
       {puzzle && <PuzzleById engine={e} id={puzzle} onClose={() => setPuzzle(null)} />}
       {e.run.summary && <Summary e={e} hub={exit} />}
       {settings.dev && settings.inspector && <DevInspector e={e} />}

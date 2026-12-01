@@ -21,6 +21,8 @@ export class Ch {
     return this._add(n)
   }
   sys(o) { return this._add({ type: 'systemEvent', ...o }) }
+  /** Vida ambiental: mensaje tardío NO bloqueante tras afterMs (ms) */
+  later(chat, from, text, afterMs = 15000) { return this._add({ type: 'ambient', chatId: chat, senderId: from, text, afterMs }) }
   chat(chatId, text) { return this._add({ type: 'unlockChat', chatId, text }) }
   gallery(imageId) { return this._add({ type: 'unlockGallery', imageId }) }
   note(noteId) { return this._add({ type: 'unlockNote', noteId }) }

@@ -25,14 +25,14 @@ function tone(freq: number, dur: number, type: OscillatorType = 'sine', vol = 0.
 }
 
 export const sfx = {
-  message() { tone(880, 0.12, 'sine', 0.07); tone(1320, 0.18, 'sine', 0.06, 0.09) },
-  typing() { tone(520 + Math.random() * 80, 0.03, 'square', 0.015) },
-  send() { tone(660, 0.08, 'triangle', 0.06); tone(990, 0.1, 'triangle', 0.05, 0.06) },
-  alert() { for (let i = 0; i < 3; i++) tone(i % 2 ? 620 : 880, 0.16, 'sawtooth', 0.07, i * 0.2) },
-  call() { for (let i = 0; i < 4; i++) { tone(440, 0.25, 'sine', 0.08, i * 0.6); tone(480, 0.25, 'sine', 0.08, i * 0.6) } },
-  ok() { tone(523, 0.1, 'triangle', 0.07); tone(659, 0.1, 'triangle', 0.07, 0.1); tone(784, 0.25, 'triangle', 0.08, 0.2) },
-  fail() { tone(220, 0.25, 'sawtooth', 0.07); tone(160, 0.3, 'sawtooth', 0.07, 0.2) },
-  key() { tone(700, 0.04, 'square', 0.03) },
+  message() { tone(740, 0.09, 'sine', 0.03); tone(988, 0.16, 'sine', 0.025, 0.07) },
+  typing() { tone(520 + Math.random() * 80, 0.03, 'sine', 0.006) },
+  send() { tone(520, 0.06, 'sine', 0.03); tone(780, 0.08, 'sine', 0.025, 0.05) },
+  alert() { for (let i = 0; i < 3; i++) tone(i % 2 ? 560 : 760, 0.14, 'triangle', 0.045, i * 0.2) },
+  call() { for (let i = 0; i < 2; i++) { tone(425, 0.9, 'sine', 0.05, i * 1.5); } },
+  ok() { tone(523, 0.1, 'triangle', 0.04); tone(659, 0.1, 'triangle', 0.04, 0.1); tone(784, 0.25, 'triangle', 0.045, 0.2) },
+  fail() { tone(260, 0.2, 'triangle', 0.04); tone(190, 0.28, 'triangle', 0.04, 0.16) },
+  key() { tone(700, 0.04, 'sine', 0.02) },
   beep() { tone(1000, 0.06, 'square', 0.05) },
 }
 

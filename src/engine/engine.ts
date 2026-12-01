@@ -21,7 +21,7 @@ export function freshRun(meta: StoryMeta): RunState {
     chapter: 1, nodeId: '', flags: {}, time: meta.initial.time, battery: meta.initial.battery,
     messages, unlockedChats: meta.chats.filter(c => c.unlocked).map(c => c.id), unread,
     gallery: [...meta.initial.gallery], notes: [...meta.initial.notes], openedNotes: [], solved: [],
-    availablePuzzles: [], badge: {}, seq, summary: null,
+    availablePuzzles: [], signal: '5G', badge: {}, seq, summary: null,
   }
 }
 
@@ -43,6 +43,8 @@ export class Engine {
   private wake: (() => void) | null = null
   private chapterCache: Record<string, Chapter> = {}
   version = 0
+  shake = 0
+  session = 0
   base: string
 
   constructor(meta: StoryMeta, base: string, settings: Settings) {
@@ -94,6 +96,7 @@ export class Engine {
       if (tok !== this.runId) return
       this.run = run; this.chapter = ch
     }
+    this.session++
     this.emit()
     void this.loop()
   }
@@ -111,6 +114,7 @@ export class Engine {
     if (tok !== this.runId) return
     this.run = this.fix(clone(snap)); this.chapter = ch
     this.run.summary = null
+    this.session++
     this.persist(); this.emit()
     void this.loop()
   }
@@ -138,7 +142,9 @@ export class Engine {
   }
   private notify(b: Omit<Banner, 'id'>) {
     const nb = { ...b, id: ++this.bannerId }
-    this.banners = [...this.banners, nb].slice(-3)
+    // un solo aviso por chat: el nuevo sustituye al anterior
+    const keep = this.banners.filter(x => !(b.chatId && x.chatId === b.chatId) && !(!b.chatId && x.title === b.title))
+    this.banners = [...keep, nb].slice(-2)
     this.emit()
     window.setTimeout(() => { this.banners = this.banners.filter(x => x.id !== nb.id); this.emit() }, 5200)
   }
@@ -148,6 +154,25 @@ export class Engine {
   private chatTitle(id: string) { return this.meta.chats.find(c => c.id === id)?.title ?? id }
 
   private isOpen(chatId: string) { return this.view.app === 'messages' && this.view.chatId === chatId }
+  /** Parpadeo de cobertura: 5G → 3G → sin servicio → 5G (Sombra interfiere la señal) */
+  signalGlitch() {
+    const seq: [string, number][] = [['3G', 0], ['Sin servicio', 1400], ['3G', 3600], ['5G', 4800]]
+    for (const [sg, t] of seq) window.setTimeout(() => { this.run.signal = sg; this.emit() }, t * this.ms)
+  }
+  presenceOf(charId: string): string {
+    if (this.typing?.from === charId) return 'escribiendo…'
+    const unlocked = (c: string) => this.run.unlockedChats.includes(c)
+    if (this.run.signal === 'Sin servicio' && ['mateo', 'elena', 'clara'].includes(charId)) return 'sin conexión'
+    switch (charId) {
+      case 'clara': return unlocked('clara') ? 'en línea · terminal temporal' : 'últ. vez hoy a las 03:14'
+      case 'mama': return 'últ. vez hoy a las 01:10'
+      case 'marta': return 'últ. vez hoy a las 05:02'
+      case 'casero': return 'últ. vez hoy a las 04:30'
+      case 'sombra': return this.run.chapter >= 3 ? 'en línea · rastreando' : 'en línea'
+      case 'mateo': return this.run.chapter >= 3 && this.run.flags.cap1 === 'B' ? 'en línea · desconfía' : 'en línea'
+      default: return 'en línea'
+    }
+  }
   private rnd(a: number, b: number) { return a + Math.random() * (b - a) }
 
   setView(v: View) {
@@ -206,6 +231,20 @@ export class Engine {
           if (!(await this.sleep(700)) || !alive()) return // ✓✓ leído → luego «escribiendo…»
           break
         }
+        case 'ambient': {
+          // Micro-evento de vida del teléfono: no bloquea ni interrumpe el turno del jugador
+          const n = node
+          const deliver = () => {
+            if (!alive()) return
+            if (this.pendingChoice || this.typing) { window.setTimeout(deliver, 2500); return }
+            if (!this.run.unlockedChats.includes(n.chatId)) this.run.unlockedChats.push(n.chatId)
+            this.push(n.chatId, { from: n.senderId, text: n.text }); sfx.message()
+            if (!this.isOpen(n.chatId)) { this.run.unread[n.chatId] = (this.run.unread[n.chatId] ?? 0) + 1; this.notify({ chatId: n.chatId, title: this.chatTitle(n.chatId), text: n.text, target: 'messages' }) }
+            this.persist(); this.emit()
+          }
+          window.setTimeout(deliver, n.afterMs * this.ms)
+          adv(n.next); break
+        }
         case 'waitFor': {
           while (!evalCond(node.expr, this.run.flags)) {
             this.waiting = { chatId: node.chatId, hint: node.hint }; this.emit()
@@ -249,10 +288,16 @@ export class Engine {
         case 'systemEvent': {
           if (!(await this.sleep(node.delayMs ?? 700)) || !alive()) return
           if (node.time) this.run.time = node.time
-          if (node.battery !== undefined) this.run.battery = node.battery
+          if (node.battery !== undefined) {
+            const old = this.run.battery; this.run.battery = node.battery
+            for (const t of [20, 10, 5]) if (old > t && node.battery <= t) { this.shake++; sfx.alert(); this.notify({ title: '🔋 Batería baja', text: `Queda el ${t}%. Conecta el cargador.`, target: undefined }) }
+          }
+          if (node.signal) this.run.signal = node.signal
+          if (node.glitch) this.signalGlitch()
+          if (node.shake) this.shake++
           if (node.setFlags) Object.assign(this.run.flags, node.setFlags)
           if (node.text) this.push(node.chatId ?? 'mateo', { from: 'system', text: node.text, system: true })
-          if (node.alert) { sfx.alert(); this.notify({ title: '⚠ Sistema', text: node.alert }) }
+          if (node.alert) { sfx.alert(); this.shake++; this.notify({ title: '⚠ Sistema', text: node.alert }) }
           adv(node.next); this.emit(); break
         }
         case 'chapterEnd': {

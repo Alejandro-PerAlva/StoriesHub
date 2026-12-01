@@ -30,14 +30,14 @@
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Están ardiendo. Vértice dice que es «una campaña de difamación».",
+   "text": "Están ardiendo. Vértice dice que es «una campaña de difamación»",
    "next": "c3_5"
   },
   "c3_5": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Pero ya no pueden negarlo. Y tú me dijiste la verdad desde el principio. Eso pesa.",
+   "text": "Pero ya no pueden negarlo. Y tú me dijiste la verdad desde el principio. Eso pesa",
    "next": "c3_15"
   },
   "c3_6": {
@@ -50,14 +50,14 @@
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Cero prensa. Elena aparca a trescientos metros. Yo estoy tras el muro de las vías.",
+   "text": "Cero prensa. Elena aparca a trescientos metros. Yo, tras el muro de las vías",
    "next": "c3_8"
   },
   "c3_8": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Sombra está muy callada. Eso me da más miedo que sus mensajes.",
+   "text": "Sombra lleva rato callada. Eso me da más miedo que sus mensajes",
    "next": "c3_15"
   },
   "c3_9": {
@@ -77,28 +77,28 @@
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Lo han visto todos. Y yo sé quién lo envió. Y sé que no era Clara.",
+   "text": "Lo ha visto todo el mundo. Y yo sé quién lo mandó. No era Clara",
    "next": "c3_12"
   },
   "c3_12": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Cuando esto pase, quiero saber cuánto sabías de lo que iba a pasar con mi nombre.",
+   "text": "Cuando esto acabe quiero saber cuánto sabías de lo que le iba a pasar a mi nombre",
    "next": "c3_15"
   },
   "c3_13": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Estoy en la parte trasera del polígono. Y sigo sin saber quién eres.",
+   "text": "Estoy detrás del polígono. Y sigo sin saber quién eres",
    "next": "c3_14"
   },
   "c3_14": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Sombra me ofreció un trato: mi libertad a cambio de ti. No he dicho que sí. Todavía.",
+   "text": "Sombra me ofreció un trato: mi libertad por ti. No he dicho que sí. Todavía",
    "next": "c3_15"
   },
   "c3_15": {
@@ -141,56 +141,56 @@
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Tenso. Cada coche que pasa parece uno de ellos.",
+   "text": "Tenso. Cada coche que pasa parece uno de ellos",
    "next": "c3_17"
   },
   "c3_17": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Dos guardias en el muelle. No sé si hay más dentro.",
+   "text": "Dos guardias en el muelle. Dentro, no sé",
    "next": "c3_23"
   },
   "c3_18": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Lo intento. No sé qué haremos si Clara no está en la 12.",
+   "text": "Lo intento. Pero si Clara no está en la 12 no sé qué hacemos",
    "next": "c3_23"
   },
   "c3_19": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Más que antes de conocerte. Y eso ya es mucho.",
+   "text": "Más que antes. Y eso ya es mucho",
    "next": "c3_20"
   },
   "c3_20": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Hoy no me queda otra, ¿no?",
+   "text": "Hoy tampoco me queda otra, ¿no?",
    "next": "c3_23"
   },
   "c3_21": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Confiar es una palabra grande.",
+   "text": "Confiar es una palabra muy grande",
    "next": "c3_22"
   },
   "c3_22": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Cuando Clara aparezca, lo hablaremos tú, ella y yo.",
+   "text": "Cuando Clara aparezca lo hablamos los tres",
    "next": "c3_23"
   },
   "c3_23": {
    "type": "message",
    "chatId": "sombra",
    "senderId": "sombra",
-   "text": "Tu batería muere en minutos y aun así sigues. Eso me gusta.",
+   "text": "Tu batería muere en minutos. Y sigues ahí.",
    "next": "c3_24"
   },
   "c3_24": {
@@ -203,14 +203,14 @@
    "type": "message",
    "chatId": "sombra",
    "senderId": "sombra",
-   "text": "Han publicado. Mi cliente va a hundirse; yo no. Dime dónde estás y esto acaba bien para alguien.",
+   "text": "Han publicado. Mi cliente se hunde. Yo no. Dime dónde estás y alguien sale bien parado.",
    "next": "c3_27"
   },
   "c3_26": {
    "type": "message",
    "chatId": "sombra",
    "senderId": "sombra",
-   "text": "Nadie ha publicado: miedo o plan. Sé que vais a por la 12. Os espero.",
+   "text": "Nadie ha publicado. Miedo o plan. Vais a la 12. Os espero.",
    "next": "c3_27"
   },
   "c3_27": {
@@ -258,53 +258,61 @@
    "type": "message",
    "chatId": "sombra",
    "senderId": "sombra",
-   "text": "Los tratos se hacen entre iguales.",
+   "text": "Los tratos son entre iguales.",
    "next": "c3_31"
   },
   "c3_31": {
    "type": "message",
    "chatId": "sombra",
    "senderId": "sombra",
-   "text": "Tú estás sosteniendo un móvil con un 12 %.",
+   "text": "Tú sostienes un móvil al 12 %.",
    "next": "c3_34"
   },
   "c3_32": {
    "type": "message",
    "chatId": "sombra",
    "senderId": "sombra",
-   "text": "Porque pagan. Y porque me gusta ganar.",
+   "text": "Pagan.",
    "next": "c3_33"
   },
   "c3_33": {
    "type": "message",
    "chatId": "sombra",
    "senderId": "sombra",
-   "text": "Nunca he perdido una noche.",
+   "text": "Y no he perdido una noche en mi vida.",
    "next": "c3_34"
   },
   "c3_34": {
    "type": "systemEvent",
    "time": "06:46",
    "battery": 12,
-   "alert": "Batería 12%",
+   "glitch": true,
    "delayMs": 1200,
    "next": "c3_35"
   },
   "c3_35": {
-   "type": "message",
-   "chatId": "grupo_amigos",
-   "senderId": "pablo",
-   "text": "Vértice ha llamado a mi curro preguntando por Clara. He colgado. ¿Qué hago?",
+   "type": "ambient",
+   "chatId": "mama",
+   "senderId": "mama",
+   "text": "Hija, por favor, dime algo. Una palabra. Solo una.",
+   "afterMs": 12000,
    "next": "c3_36"
   },
   "c3_36": {
    "type": "message",
-   "chatId": "piso",
-   "senderId": "marta",
-   "text": "Clara, hay un coche gris abajo desde las cinco. Estoy asustada.",
+   "chatId": "grupo_amigos",
+   "senderId": "pablo",
+   "text": "Me han llamado de Vértice al curro preguntando por Clara. He colgado. ¿Y ahora qué hago?",
    "next": "c3_37"
   },
   "c3_37": {
+   "type": "message",
+   "chatId": "piso",
+   "senderId": "marta",
+   "text": "Clara, hay un coche gris abajo desde las cinco. Estoy cagada de miedo",
+   "next": "c3_38"
+  },
+  "c3_38": {
    "type": "choice",
    "chatId": "mateo",
    "options": [
@@ -313,59 +321,59 @@
      "setFlags": {
       "c3c": "rush"
      },
-     "next": "c3_38"
+     "next": "c3_39"
     },
     {
      "text": "Díselo a Elena: que avise a su madre y a Marta.",
      "setFlags": {
       "c3c": "warn"
      },
-     "next": "c3_39"
+     "next": "c3_40"
     }
    ]
-  },
-  "c3_38": {
-   "type": "message",
-   "chatId": "mateo",
-   "senderId": "mateo",
-   "text": "Sí. Con el tiempo que queda, solo hay una opción: ir hasta el final.",
-   "next": "c3_41"
   },
   "c3_39": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Ahora mismo. Pero cada minuto cuenta.",
-   "next": "c3_40"
+   "text": "Sí. Con lo que queda solo hay una opción: ir hasta el final",
+   "next": "c3_42"
   },
   "c3_40": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Voy a pedirle que apague los móviles.",
+   "text": "Ahora mismo. Pero cada minuto cuenta",
    "next": "c3_41"
   },
   "c3_41": {
-   "type": "unlockChat",
-   "chatId": "clara",
-   "text": "Terminal de Emergencia",
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Le digo que apague los móviles",
    "next": "c3_42"
   },
   "c3_42": {
-   "type": "message",
+   "type": "unlockChat",
    "chatId": "clara",
-   "senderId": "clara",
-   "text": "¿Hola?",
+   "text": "Terminal de Emergencia",
    "next": "c3_43"
   },
   "c3_43": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Creo que… funciona. Alguien ha dejado un terminal de servicio encendido en la sala. Lo estoy usando con lo que me queda.",
+   "text": "¿Hola?",
    "next": "c3_44"
   },
   "c3_44": {
+   "type": "message",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "Funciona. Alguien dejó un terminal de servicio encendido en la sala. Lo uso mientras dure",
+   "next": "c3_45"
+  },
+  "c3_45": {
    "type": "choice",
    "chatId": "clara",
    "options": [
@@ -374,94 +382,94 @@
      "setFlags": {
       "clara_asked": "verify"
      },
-     "next": "c3_45"
+     "next": "c3_46"
     },
     {
      "text": "Tranquila. Soy quien encontró tu móvil. Estoy intentando sacarte de ahí.",
      "setFlags": {
       "clara_asked": "honest"
      },
-     "next": "c3_47"
+     "next": "c3_48"
     },
     {
      "text": "Soy Clara.",
      "setFlags": {
       "clara_asked": "lie"
      },
-     "next": "c3_49"
+     "next": "c3_50"
     }
    ]
-  },
-  "c3_45": {
-   "type": "message",
-   "chatId": "clara",
-   "senderId": "clara",
-   "text": "Sí. Y reconozco el nombre de mi chat con Elena en esta pantalla.",
-   "next": "c3_46"
   },
   "c3_46": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Tú no eres Mateo. ¿Quién eres?",
-   "next": "c3_51"
+   "text": "Sí. Reconozco mi chat con Elena en esta pantalla",
+   "next": "c3_47"
   },
   "c3_47": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Entonces tienes un nombre y no me lo vas a dar. Está bien.",
-   "next": "c3_48"
+   "text": "Tú no eres Mateo. ¿Quién eres?",
+   "next": "c3_52"
   },
   "c3_48": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Importa lo que has hecho, no lo que eres.",
-   "next": "c3_51"
+   "text": "Entonces tienes un nombre y no me lo vas a dar. Vale",
+   "next": "c3_49"
   },
   "c3_49": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "…",
-   "next": "c3_50"
+   "text": "Me importa lo que has hecho, no lo que eres",
+   "next": "c3_52"
   },
   "c3_50": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Qué raro. Porque Clara soy yo, y estoy aquí, viva, tecleando.",
+   "text": "…",
    "next": "c3_51"
   },
   "c3_51": {
-   "type": "condition",
-   "expr": "cap1=='A'",
-   "then": "c3_52",
-   "else": "c3_53"
-  },
-  "c3_52": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Mateo me dijo ayer: «si me escribe un desconocido, que no me mienta». Parece que a ti no se te ha olvidado.",
-   "next": "c3_54"
+   "text": "Qué raro. Clara soy yo. Y estoy aquí, viva, tecleando",
+   "next": "c3_52"
+  },
+  "c3_52": {
+   "type": "condition",
+   "expr": "cap1=='A'",
+   "then": "c3_53",
+   "else": "c3_54"
   },
   "c3_53": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Voy a ser sincera: si alguien se hizo pasar por mí con Mateo, voy a tener esa conversación. Pero no ahora.",
-   "next": "c3_54"
+   "text": "Mateo dice siempre: «si me escribe un desconocido, que no me mienta». Tú no lo has hecho",
+   "next": "c3_55"
   },
   "c3_54": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Estoy en la nave 12, sala interior, con la muñeca morada. Pero respiro. Y he descubierto un panel de emergencia que Vértice no sabe que existe.",
+   "text": "Si alguien se hizo pasar por mí con Mateo, vamos a tener esa conversación. Ahora no",
    "next": "c3_55"
   },
   "c3_55": {
+   "type": "message",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "Nave 12, sala interior. Muñeca morada, pero respiro. He encontrado un panel de emergencia que Vértice ni sabe que existe",
+   "next": "c3_56"
+  },
+  "c3_56": {
    "type": "choice",
    "chatId": "clara",
    "options": [
@@ -470,77 +478,77 @@
      "setFlags": {
       "c3d": "time"
      },
-     "next": "c3_56"
+     "next": "c3_57"
     },
     {
      "text": "¿Hay guardias dentro?",
      "setFlags": {
       "c3d": "guards"
      },
-     "next": "c3_57"
+     "next": "c3_58"
     },
     {
      "text": "¿Qué necesitas de mí?",
      "setFlags": {
       "c3d": "need"
      },
-     "next": "c3_58"
+     "next": "c3_59"
     }
    ]
-  },
-  "c3_56": {
-   "type": "message",
-   "chatId": "clara",
-   "senderId": "clara",
-   "text": "Cinco minutos desde que corten la corriente. Sombra lo hará pronto.",
-   "next": "c3_59"
   },
   "c3_57": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Uno que hace ronda cada ocho minutos. El último pasó hace dos.",
-   "next": "c3_59"
+   "text": "Cinco minutos desde que corten la corriente. Sombra lo hará ya",
+   "next": "c3_60"
   },
   "c3_58": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Tres cosas. Ahora te las cuento.",
-   "next": "c3_59"
+   "text": "Uno. Ronda cada ocho minutos. Pasó hace dos",
+   "next": "c3_60"
   },
   "c3_59": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Capa uno: un código de consigna. Mi seguro. Lo conté en el grupo de la cena, en broma. Pablo se rió. Era verdad.",
+   "text": "Tres cosas. Te las cuento",
    "next": "c3_60"
   },
   "c3_60": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Capa dos: sintonizar el canal de la cerradura. Un pulso, más rápido cuanto más cerca.",
+   "text": "Capa uno: código de consigna. Mi seguro. Lo solté en el grupo de la cena, de coña. Pablo se rió. Iba en serio",
    "next": "c3_61"
   },
   "c3_61": {
-   "type": "unlockNote",
-   "noteId": "ultima",
-   "next": "c3_62"
-  },
-  "c3_62": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Capa tres: la salida buena. Te mando el plano. Hay cuatro puertas y solo una es de verdad.",
+   "text": "Capa dos: sintonizar el canal de la cerradura. Un pulso, más rápido cuanto más cerca",
+   "next": "c3_62"
+  },
+  "c3_62": {
+   "type": "unlockNote",
+   "noteId": "ultima",
    "next": "c3_63"
   },
   "c3_63": {
-   "type": "unlockGallery",
-   "imageId": "plano_almacen",
+   "type": "message",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "Capa tres: la salida buena. Te mando el plano. Cuatro puertas, una sola de verdad",
    "next": "c3_64"
   },
   "c3_64": {
+   "type": "unlockGallery",
+   "imageId": "plano_almacen",
+   "next": "c3_65"
+  },
+  "c3_65": {
    "type": "choice",
    "chatId": "clara",
    "options": [
@@ -549,73 +557,82 @@
      "setFlags": {
       "c3e": "chat"
      },
-     "next": "c3_65"
+     "next": "c3_66"
     },
     {
      "text": "¿Y la salida? ¿Cómo sé cuál es la buena?",
      "setFlags": {
       "c3e": "exit"
      },
-     "next": "c3_66"
+     "next": "c3_67"
     },
     {
      "text": "Lo haré. Aguanta.",
      "setFlags": {
       "c3e": "hold"
      },
-     "next": "c3_67"
+     "next": "c3_68"
     }
    ]
-  },
-  "c3_65": {
-   "type": "message",
-   "chatId": "clara",
-   "senderId": "clara",
-   "text": "Mensajes → «Cena Viernes». Lo escribí yo misma, con un emoji.",
-   "next": "c3_68"
   },
   "c3_66": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "La que no tiene cámara ni vigilancia y se pueda abrir. Mira el plano con lupa.",
-   "next": "c3_68"
+   "text": "Mensajes, «Cena Viernes». Lo escribí yo, con un emoji",
+   "next": "c3_69"
   },
   "c3_67": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Aguanto. Pero date prisa.",
-   "next": "c3_68"
+   "text": "La que no tenga cámara ni guardia y se pueda abrir. Mira el plano con lupa",
+   "next": "c3_69"
   },
   "c3_68": {
+   "type": "message",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "Aguanto. Date prisa",
+   "next": "c3_69"
+  },
+  "c3_69": {
    "type": "systemEvent",
    "time": "06:49",
    "battery": 9,
    "alert": "APAGADO REMOTO PROGRAMADO · quedan 04:59",
+   "glitch": true,
    "delayMs": 1000,
-   "next": "c3_69"
-  },
-  "c3_69": {
-   "type": "message",
-   "chatId": "sombra",
-   "senderId": "sombra",
-   "text": "Lo he visto. Estás usando su panel. Ya no hay nada que hacer.",
    "next": "c3_70"
   },
   "c3_70": {
-   "type": "triggerPuzzle",
-   "puzzleId": "extract",
+   "type": "ambient",
+   "chatId": "banco",
+   "senderId": "banco",
+   "text": "MERIDIAN SEGURIDAD: Se ha cerrado la sesión en tu dispositivo por actividad sospechosa.",
+   "afterMs": 15000,
    "next": "c3_71"
   },
   "c3_71": {
+   "type": "message",
+   "chatId": "sombra",
+   "senderId": "sombra",
+   "text": "Lo he visto. Usas su panel. Ya no importa.",
+   "next": "c3_72"
+  },
+  "c3_72": {
+   "type": "triggerPuzzle",
+   "puzzleId": "extract",
+   "next": "c3_73"
+  },
+  "c3_73": {
    "type": "waitFor",
    "expr": "extract_ok",
    "chatId": "clara",
    "hint": "Herramientas → Extracción de emergencia: código de consigna (chat «Cena Viernes»), frecuencia por pulso y salida correcta en el plano.",
-   "next": "c3_72"
+   "next": "c3_74"
   },
-  "c3_72": {
+  "c3_74": {
    "type": "choice",
    "chatId": "clara",
    "options": [
@@ -624,75 +641,62 @@
      "setFlags": {
       "share_ext": "go"
      },
-     "next": "c3_73"
+     "next": "c3_75"
     },
     {
      "text": "He abierto la 318, el canal y la S3. ¿Qué más?",
      "setFlags": {
       "share_ext": "all"
      },
-     "next": "c3_75"
+     "next": "c3_77"
     },
     {
      "text": "Corre, Clara.",
      "setFlags": {
       "share_ext": "run"
      },
-     "next": "c3_77"
+     "next": "c3_79"
     }
    ]
-  },
-  "c3_73": {
-   "type": "message",
-   "chatId": "clara",
-   "senderId": "clara",
-   "text": "Oigo el cerrojo. Se ha abierto.",
-   "next": "c3_74"
-  },
-  "c3_74": {
-   "type": "message",
-   "chatId": "clara",
-   "senderId": "clara",
-   "text": "Tengo noventa segundos hasta que Sombra corte la corriente.",
-   "next": "c3_78"
   },
   "c3_75": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Perfecto. Eres mejor que mis colegas.",
+   "text": "Oigo el cerrojo. Se ha abierto",
    "next": "c3_76"
   },
   "c3_76": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Pero necesito que decidas algo, ahora.",
-   "next": "c3_78"
+   "text": "Noventa segundos hasta que Sombra corte la luz",
+   "next": "c3_80"
   },
   "c3_77": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Corro. Y tú no te apagues.",
+   "text": "Perfecto. Eres mejor que algunos colegas",
    "next": "c3_78"
   },
   "c3_78": {
-   "type": "condition",
-   "expr": "cap1=='A' && cap2=='A'",
-   "then": "c3_79",
-   "else": "c3_80"
+   "type": "message",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "Pero necesito que decidas algo. Ya",
+   "next": "c3_80"
   },
   "c3_79": {
    "type": "message",
-   "chatId": "sombra",
-   "senderId": "sombra",
-   "text": "No era lo que quería. Pero la prensa ya lo sabe todo.",
-   "next": "c3_85"
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "Corro. Tú no te apagues",
+   "next": "c3_80"
   },
   "c3_80": {
    "type": "condition",
-   "expr": "cap1=='A' && cap2=='B'",
+   "expr": "cap1=='A' && cap2=='A'",
    "then": "c3_81",
    "else": "c3_82"
   },
@@ -700,12 +704,12 @@
    "type": "message",
    "chatId": "sombra",
    "senderId": "sombra",
-   "text": "Sabía que vendríais en silencio. Tengo veinte minutos para borraros a todos.",
-   "next": "c3_85"
+   "text": "No quería esto. La prensa ya lo sabe todo.",
+   "next": "c3_87"
   },
   "c3_82": {
    "type": "condition",
-   "expr": "cap1=='B' && cap2=='A'",
+   "expr": "cap1=='A' && cap2=='B'",
    "then": "c3_83",
    "else": "c3_84"
   },
@@ -713,17 +717,30 @@
    "type": "message",
    "chatId": "sombra",
    "senderId": "sombra",
-   "text": "Hay alguien aquí que ha mentido mucho. Y no soy yo.",
-   "next": "c3_85"
+   "text": "Veníais en silencio. Veinte minutos para borraros a todos.",
+   "next": "c3_87"
   },
   "c3_84": {
+   "type": "condition",
+   "expr": "cap1=='B' && cap2=='A'",
+   "then": "c3_85",
+   "else": "c3_86"
+  },
+  "c3_85": {
    "type": "message",
    "chatId": "sombra",
    "senderId": "sombra",
-   "text": "Quien miente, sobrevive. Quien confía, no. Vamos a ver cuál eres.",
-   "next": "c3_85"
+   "text": "Aquí hay alguien que ha mentido mucho. No soy yo.",
+   "next": "c3_87"
   },
-  "c3_85": {
+  "c3_86": {
+   "type": "message",
+   "chatId": "sombra",
+   "senderId": "sombra",
+   "text": "Quien miente sobrevive. Quien confía, no. Veamos cuál eres.",
+   "next": "c3_87"
+  },
+  "c3_87": {
    "type": "choice",
    "chatId": "sombra",
    "options": [
@@ -732,61 +749,61 @@
      "setFlags": {
       "c3g": "brave"
      },
-     "next": "c3_86"
+     "next": "c3_88"
     },
     {
      "text": "Ya has perdido. Lo sabes.",
      "setFlags": {
       "c3g": "win"
      },
-     "next": "c3_87"
+     "next": "c3_89"
     }
    ]
   },
-  "c3_86": {
+  "c3_88": {
    "type": "message",
    "chatId": "sombra",
    "senderId": "sombra",
    "text": "Deberías.",
-   "next": "c3_88"
+   "next": "c3_90"
   },
-  "c3_87": {
+  "c3_89": {
    "type": "message",
    "chatId": "sombra",
    "senderId": "sombra",
-   "text": "Eso se decide en los últimos segundos.",
-   "next": "c3_88"
+   "text": "Se decide en los últimos segundos.",
+   "next": "c3_90"
   },
-  "c3_88": {
+  "c3_90": {
    "type": "systemEvent",
    "time": "06:53",
    "battery": 5,
    "alert": "Batería 5% · Señal débil",
    "delayMs": 1200,
-   "next": "c3_89"
-  },
-  "c3_89": {
-   "type": "message",
-   "chatId": "clara",
-   "senderId": "clara",
-   "text": "Tengo que pedirte algo. El terminal solo me da dos opciones.",
-   "next": "c3_90"
-  },
-  "c3_90": {
-   "type": "message",
-   "chatId": "clara",
-   "senderId": "clara",
-   "text": "Una: borrar el móvil y mandar una señal falsa a la otra punta de la ciudad.",
    "next": "c3_91"
   },
   "c3_91": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Dos: mantener audio y GPS abiertos, en directo. Llegará quien tenga que llegar. Y Sombra también.",
+   "text": "Tengo que pedirte algo. El terminal solo da dos opciones",
    "next": "c3_92"
   },
   "c3_92": {
+   "type": "message",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "Una: borrar el móvil y mandar una señal falsa al otro lado de la ciudad",
+   "next": "c3_93"
+  },
+  "c3_93": {
+   "type": "message",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "Dos: audio y GPS abiertos, en directo. Llegará quien tenga que llegar. Sombra también",
+   "next": "c3_94"
+  },
+  "c3_94": {
    "type": "choice",
    "chatId": "clara",
    "options": [
@@ -795,32 +812,32 @@
      "setFlags": {
       "c3f": "wipe"
      },
-     "next": "c3_93"
+     "next": "c3_95"
     },
     {
      "text": "¿Y si dejo la transmisión abierta?",
      "setFlags": {
       "c3f": "live"
      },
-     "next": "c3_94"
+     "next": "c3_96"
     }
    ]
   },
-  "c3_93": {
-   "type": "message",
-   "chatId": "clara",
-   "senderId": "clara",
-   "text": "Sombra los sigue a ellos. Yo salgo por las vías. Pero todo lo que sabes desaparece.",
-   "next": "c3_95"
-  },
-  "c3_94": {
-   "type": "message",
-   "chatId": "clara",
-   "senderId": "clara",
-   "text": "Mucha gente oirá lo que pase. Pero Sombra sabrá dónde estoy.",
-   "next": "c3_95"
-  },
   "c3_95": {
+   "type": "message",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "Sombra los sigue a ellos. Yo salgo por las vías. Pero todo lo que sabes se pierde",
+   "next": "c3_97"
+  },
+  "c3_96": {
+   "type": "message",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "Mucha gente oirá lo que pase. Pero Sombra sabrá dónde estoy",
+   "next": "c3_97"
+  },
+  "c3_97": {
    "type": "choice",
    "chatId": "clara",
    "options": [
@@ -829,142 +846,149 @@
      "setFlags": {
       "cap3": "A"
      },
-     "next": "c3_96"
+     "next": "c3_98"
     },
     {
      "text": "Mantén la transmisión abierta: audio y GPS en directo.",
      "setFlags": {
       "cap3": "B"
      },
-     "next": "c3_97"
+     "next": "c3_99"
     }
    ]
   },
-  "c3_96": {
-   "type": "message",
-   "chatId": "clara",
-   "senderId": "clara",
-   "text": "Hecho. Todo borrado. Aviso a Mateo y Elena.",
-   "next": "c3_98"
-  },
-  "c3_97": {
-   "type": "message",
-   "chatId": "clara",
-   "senderId": "clara",
-   "text": "Entendido. Dejo el micro abierto. Empieza la emisión.",
-   "next": "c3_98"
-  },
   "c3_98": {
-   "type": "condition",
-   "expr": "cap1=='A' && cap2=='A' && cap3=='A'",
-   "then": "c3_99",
-   "else": "c3_112"
+   "type": "message",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "Hecho. Todo borrado. Aviso a Mateo y a Elena",
+   "next": "c3_100"
   },
   "c3_99": {
+   "type": "message",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "Vale. Micro abierto. Empiezo a emitir",
+   "next": "c3_100"
+  },
+  "c3_100": {
+   "type": "condition",
+   "expr": "cap1=='A' && cap2=='A' && cap3=='A'",
+   "then": "c3_101",
+   "else": "c3_115"
+  },
+  "c3_101": {
    "type": "systemEvent",
    "time": "06:56",
    "battery": 2,
    "delayMs": 1200,
-   "next": "c3_100"
-  },
-  "c3_100": {
-   "type": "message",
-   "chatId": "clara",
-   "senderId": "clara",
-   "text": "Señal falsa enviada a la otra punta de la ciudad. Los están siguiendo a un camino vacío.",
-   "next": "c3_101"
-  },
-  "c3_101": {
-   "type": "message",
-   "chatId": "clara",
-   "senderId": "clara",
-   "text": "Salí por las vías. Elena me ha abrazado tan fuerte que me ha dolido y me daba igual.",
    "next": "c3_102"
   },
   "c3_102": {
-   "type": "choice",
+   "type": "message",
    "chatId": "clara",
-   "options": [
-    {
-     "text": "¿Estás herida? ¿Necesitas médico?",
-     "next": "c3_103"
-    },
-    {
-     "text": "Me alegro tanto de oírte. De verdad.",
-     "next": "c3_104"
-    }
-   ]
+   "senderId": "clara",
+   "text": "Señal falsa enviada. Los están siguiendo hacia una nave vacía en Getafe",
+   "next": "c3_103"
   },
   "c3_103": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "La muñeca. Nada que no cure un buen café y mucho sueño.",
-   "next": "c3_105"
+   "text": "Salí por las vías. Elena me ha abrazado tan fuerte que me ha dolido y me ha dado igual",
+   "next": "c3_104"
   },
   "c3_104": {
-   "type": "message",
+   "type": "choice",
    "chatId": "clara",
-   "senderId": "clara",
-   "text": "Y yo de leerte. Cuando esto pase te invito a ese café.",
-   "next": "c3_105"
+   "options": [
+    {
+     "text": "¿Estás herida? ¿Necesitas un médico?",
+     "next": "c3_105"
+    },
+    {
+     "text": "Me alegro tanto de leerte. De verdad.",
+     "next": "c3_106"
+    }
+   ]
   },
   "c3_105": {
    "type": "message",
-   "chatId": "mateo",
-   "senderId": "mateo",
-   "text": "Aldaya está esposado. La sede, precintada. Con el Archivo en portada, nadie puede taparlo.",
-   "next": "c3_106"
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "La muñeca. Nada que no arregle un café y dormir doce horas",
+   "next": "c3_107"
   },
   "c3_106": {
+   "type": "message",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "Y yo de que hayas contestado, aunque no sepa a quién. Te invito a ese café",
+   "next": "c3_107"
+  },
+  "c3_107": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Aldaya, esposado. La sede, precintada. Con el archivo en portada ya no hay quien lo tape",
+   "next": "c3_108"
+  },
+  "c3_108": {
    "type": "message",
    "chatId": "redaccion",
    "senderId": "ricardo",
    "text": "Vega, estás despedida por no avisarme. ¿Mañana a las 9 para firmar el contrato nuevo?",
-   "next": "c3_107"
+   "next": "c3_109"
   },
-  "c3_107": {
+  "c3_109": {
    "type": "choice",
    "chatId": "sombra",
    "options": [
     {
      "text": "Se acabó, Sombra.",
-     "next": "c3_108"
+     "next": "c3_110"
     },
     {
      "text": "Que tengas suerte ahí fuera.",
-     "next": "c3_109"
+     "next": "c3_111"
     }
    ]
   },
-  "c3_108": {
-   "type": "message",
-   "chatId": "sombra",
-   "senderId": "sombra",
-   "text": "Contrato rescindido. No hay nadie a quien rastrear.",
-   "next": "c3_110"
-  },
-  "c3_109": {
-   "type": "message",
-   "chatId": "sombra",
-   "senderId": "sombra",
-   "text": "La suerte no es mi departamento. Adiós.",
-   "next": "c3_110"
-  },
   "c3_110": {
+   "type": "message",
+   "chatId": "sombra",
+   "senderId": "sombra",
+   "text": "Contrato rescindido. No queda nadie a quien rastrear.",
+   "next": "c3_112"
+  },
+  "c3_111": {
+   "type": "message",
+   "chatId": "sombra",
+   "senderId": "sombra",
+   "text": "La suerte no es mi departamento.",
+   "next": "c3_112"
+  },
+  "c3_112": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Te he borrado de mis chats para que no te encuentren. Pero te llevo en un sitio donde solo yo miro. Gracias por quedarte.",
-   "next": "c3_111"
+   "text": "Te he borrado de mis chats para que nadie te encuentre",
+   "next": "c3_113"
   },
-  "c3_111": {
+  "c3_113": {
+   "type": "message",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "Pero te llevo en un sitio donde solo miro yo. Gracias por quedarte",
+   "next": "c3_114"
+  },
+  "c3_114": {
    "type": "systemEvent",
    "time": "06:58",
    "battery": 1,
    "chatId": "clara",
-   "text": "Teléfono restablecido. 0 mensajes. 0 fotos. 0 notas.",
-   "delayMs": 1500,
+   "text": "Teléfono restablecido. 0 mensajes. 0 fotos. 0 notas. Amanece en la estación Norte.",
+   "delayMs": 1800,
    "next": "end_AAA"
   },
   "end_AAA": {
@@ -977,122 +1001,129 @@
    ],
    "ending": true
   },
-  "c3_112": {
+  "c3_115": {
    "type": "condition",
    "expr": "cap1=='A' && cap2=='A' && cap3=='B'",
-   "then": "c3_113",
-   "else": "c3_127"
+   "then": "c3_116",
+   "else": "c3_131"
   },
-  "c3_113": {
+  "c3_116": {
    "type": "systemEvent",
    "time": "06:56",
    "battery": 2,
    "delayMs": 1200,
-   "next": "c3_114"
-  },
-  "c3_114": {
-   "type": "message",
-   "chatId": "clara",
-   "senderId": "clara",
-   "text": "Emisión abierta. Audio y GPS en directo. Veinte mil personas escuchándonos respirar.",
-   "next": "c3_115"
-  },
-  "c3_115": {
-   "type": "message",
-   "chatId": "clara",
-   "senderId": "clara",
-   "text": "Se oyen pasos. Es Sombra, por el muelle. Y detrás… sirenas.",
-   "next": "c3_116"
-  },
-  "c3_116": {
-   "type": "choice",
-   "chatId": "clara",
-   "options": [
-    {
-     "text": "Escóndete detrás del cuadro de luces.",
-     "next": "c3_117"
-    },
-    {
-     "text": "Sigue hablando. Que todos te oigan.",
-     "next": "c3_118"
-    }
-   ]
+   "next": "c3_117"
   },
   "c3_117": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Voy. Me quedan treinta metros.",
-   "next": "c3_119"
+   "text": "Emisión abierta. Audio y GPS en directo. Veinte mil personas oyéndome respirar",
+   "next": "c3_118"
   },
   "c3_118": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Si Aldaya me escucha, que lo oiga. Lo digo: Vértice espía a 41 personas.",
+   "text": "Pasos en el muelle. Es Sombra. Y detrás… sirenas",
    "next": "c3_119"
   },
   "c3_119": {
+   "type": "choice",
+   "chatId": "clara",
+   "options": [
+    {
+     "text": "Escóndete detrás del cuadro de luces.",
+     "next": "c3_120"
+    },
+    {
+     "text": "Sigue hablando. Que todos te oigan.",
+     "next": "c3_121"
+    }
+   ]
+  },
+  "c3_120": {
+   "type": "message",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "Voy. Treinta metros",
+   "next": "c3_122"
+  },
+  "c3_121": {
+   "type": "message",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "Vértice espía a 41 personas. Firma Aldaya. Lo digo yo, en directo, con nombre y apellidos",
+   "next": "c3_122"
+  },
+  "c3_122": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Estoy dentro. ¡CLARA! ¡Aquí!",
-   "next": "c3_120"
+   "text": "Estoy dentro. CLARA. ¡AQUÍ!",
+   "next": "c3_123"
   },
-  "c3_120": {
+  "c3_123": {
    "type": "systemEvent",
    "chatId": "clara",
    "text": "Transmisión: 612.440 oyentes · Policía en el perímetro.",
    "delayMs": 1200,
-   "next": "c3_121"
+   "next": "c3_124"
   },
-  "c3_121": {
+  "c3_124": {
    "type": "message",
    "chatId": "sombra",
    "senderId": "sombra",
-   "text": "Se acabó. Pero no voy a caer sola.",
-   "next": "c3_122"
+   "text": "Se acabó. No pienso caer sola.",
+   "next": "c3_125"
   },
-  "c3_122": {
+  "c3_125": {
    "type": "choice",
    "chatId": "elena",
    "options": [
     {
      "text": "Dime que está bien.",
-     "next": "c3_123"
+     "next": "c3_126"
     },
     {
-     "text": "¿Dónde estás tú? ¿Estás a salvo?",
-     "next": "c3_124"
+     "text": "¿Y tú? ¿Estás a salvo?",
+     "next": "c3_127"
     }
    ]
   },
-  "c3_123": {
+  "c3_126": {
    "type": "message",
    "chatId": "elena",
    "senderId": "elena",
-   "text": "La tengo. Está viva. Tiene un brazo roto y se ríe. ¡Se ríe!",
-   "next": "c3_125"
+   "text": "La tengo. Brazo roto y se está riendo, joder, se ríe",
+   "next": "c3_128"
   },
-  "c3_124": {
+  "c3_127": {
    "type": "message",
    "chatId": "elena",
    "senderId": "elena",
-   "text": "En la puerta de las vías. Con mamá en camino. Gracias.",
-   "next": "c3_125"
+   "text": "En la puerta de las vías, con mamá de camino. No me sueltes ahora",
+   "next": "c3_128"
   },
-  "c3_125": {
+  "c3_128": {
    "type": "message",
    "chatId": "redaccion",
    "senderId": "ricardo",
-   "text": "Toda la redacción llorando. Y toda España oyendo cómo Aldaya intenta huir por la azotea.",
-   "next": "c3_126"
+   "text": "Toda la redacción llorando. Y toda España oyendo cómo Aldaya intenta huir por la azotea",
+   "next": "c3_129"
   },
-  "c3_126": {
+  "c3_129": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Estoy en la ambulancia. Dicen que no es grave. Gracias por no apagar.",
+   "text": "Ambulancia. Dicen que no es grave",
+   "next": "c3_130"
+  },
+  "c3_130": {
+   "type": "message",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "Seiscientas mil personas me han oído vivir. Gracias por no apagar",
    "next": "end_AAB"
   },
   "end_AAB": {
@@ -1105,117 +1136,124 @@
    ],
    "ending": true
   },
-  "c3_127": {
+  "c3_131": {
    "type": "condition",
    "expr": "cap1=='A' && cap2=='B' && cap3=='A'",
-   "then": "c3_128",
-   "else": "c3_141"
+   "then": "c3_132",
+   "else": "c3_146"
   },
-  "c3_128": {
+  "c3_132": {
    "type": "systemEvent",
    "time": "06:56",
    "battery": 2,
    "delayMs": 1200,
-   "next": "c3_129"
-  },
-  "c3_129": {
-   "type": "message",
-   "chatId": "clara",
-   "senderId": "clara",
-   "text": "Todo borrado. Señal falsa a la otra punta de la ciudad. Sombra va persiguiendo fantasmas.",
-   "next": "c3_130"
-  },
-  "c3_130": {
-   "type": "message",
-   "chatId": "clara",
-   "senderId": "clara",
-   "text": "Salgo por las vías. Elena me espera con el coche en marcha y Mateo con una moto. Parece un atraco.",
-   "next": "c3_131"
-  },
-  "c3_131": {
-   "type": "choice",
-   "chatId": "clara",
-   "options": [
-    {
-     "text": "¿Y ahora qué hacemos con el Archivo?",
-     "next": "c3_132"
-    },
-    {
-     "text": "¿Te has quedado una copia?",
-     "next": "c3_133"
-    }
-   ]
-  },
-  "c3_132": {
-   "type": "message",
-   "chatId": "clara",
-   "senderId": "clara",
-   "text": "Lo escondemos. Hasta que sepamos cómo usarlo sin que nos maten.",
-   "next": "c3_134"
+   "next": "c3_133"
   },
   "c3_133": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "No. Esa es la gracia: ya no existe en este móvil.",
+   "text": "Todo borrado. Señal falsa al otro lado de la ciudad. Sombra persiguiendo fantasmas",
    "next": "c3_134"
   },
   "c3_134": {
    "type": "message",
-   "chatId": "mateo",
-   "senderId": "mateo",
-   "text": "Nadie sabe que estuvimos aquí. Ni la policía ni la prensa. Ni Vértice.",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "Salgo por las vías. Elena en el coche con el motor en marcha, Mateo en una moto. Parecemos un atraco",
    "next": "c3_135"
   },
   "c3_135": {
-   "type": "message",
-   "chatId": "elena",
-   "senderId": "elena",
-   "text": "Mamá cree que anoche estuvimos juntas. Así debe seguir.",
-   "next": "c3_136"
-  },
-  "c3_136": {
    "type": "choice",
    "chatId": "clara",
    "options": [
     {
-     "text": "¿Te vas a esconder?",
-     "next": "c3_137"
+     "text": "¿Y ahora qué hacemos con el Archivo?",
+     "next": "c3_136"
     },
     {
-     "text": "Esto no puede quedar así.",
-     "next": "c3_138"
+     "text": "¿Te has quedado una copia?",
+     "next": "c3_137"
     }
    ]
+  },
+  "c3_136": {
+   "type": "message",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "Esconderlo. Hasta saber cómo usarlo sin que nos maten",
+   "next": "c3_138"
   },
   "c3_137": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Un tiempo. Con otro nombre, otro móvil, la misma cabeza.",
-   "next": "c3_139"
+   "text": "No. Esa es la gracia: ya no existe en este móvil",
+   "next": "c3_138"
   },
   "c3_138": {
    "type": "message",
-   "chatId": "clara",
-   "senderId": "clara",
-   "text": "No va a quedar así. Pero ahora toca respirar.",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Nadie sabe que estuvimos aquí. Ni la policía, ni la prensa, ni Vértice",
    "next": "c3_139"
   },
   "c3_139": {
    "type": "message",
-   "chatId": "clara",
-   "senderId": "clara",
-   "text": "Esto no ha acabado. Ha cambiado de manos. ¿Estás conmigo o te desvaneces?",
+   "chatId": "elena",
+   "senderId": "elena",
+   "text": "Mamá cree que anoche estuvimos las dos en casa. Que siga creyéndolo",
    "next": "c3_140"
   },
   "c3_140": {
+   "type": "choice",
+   "chatId": "clara",
+   "options": [
+    {
+     "text": "¿Te vas a esconder?",
+     "next": "c3_141"
+    },
+    {
+     "text": "Esto no puede quedar así.",
+     "next": "c3_142"
+    }
+   ]
+  },
+  "c3_141": {
+   "type": "message",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "Un tiempo. Otro nombre, otro móvil, la misma cabeza",
+   "next": "c3_143"
+  },
+  "c3_142": {
+   "type": "message",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "No va a quedar así. Pero hoy toca respirar",
+   "next": "c3_143"
+  },
+  "c3_143": {
+   "type": "message",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "Esto no ha acabado. Solo ha cambiado de manos",
+   "next": "c3_144"
+  },
+  "c3_144": {
+   "type": "message",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "¿Estás conmigo o te desvaneces?",
+   "next": "c3_145"
+  },
+  "c3_145": {
    "type": "systemEvent",
    "time": "06:58",
    "battery": 1,
    "chatId": "clara",
-   "text": "Teléfono restablecido. Transmisión interrumpida.",
-   "delayMs": 1500,
+   "text": "Teléfono restablecido. En la ventana de una oficina de la Torre Vértice se enciende una luz.",
+   "delayMs": 1800,
    "next": "end_ABA"
   },
   "end_ABA": {
@@ -1228,129 +1266,129 @@
    ],
    "ending": true
   },
-  "c3_141": {
+  "c3_146": {
    "type": "condition",
    "expr": "cap1=='A' && cap2=='B' && cap3=='B'",
-   "then": "c3_142",
-   "else": "c3_157"
+   "then": "c3_147",
+   "else": "c3_162"
   },
-  "c3_142": {
+  "c3_147": {
    "type": "systemEvent",
    "time": "06:56",
    "battery": 2,
    "delayMs": 1200,
-   "next": "c3_143"
+   "next": "c3_148"
   },
-  "c3_143": {
+  "c3_148": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Emisión abierta. Coordenadas en directo. Policía de camino: veintidós minutos… diez… cinco.",
-   "next": "c3_144"
+   "text": "Emisión abierta. Coordenadas en directo. Policía a veintidós minutos… diez… cinco",
+   "next": "c3_149"
   },
-  "c3_144": {
+  "c3_149": {
    "type": "choice",
    "chatId": "clara",
    "options": [
     {
      "text": "Aguanta. Ya casi llegan.",
-     "next": "c3_145"
+     "next": "c3_150"
     },
     {
      "text": "Apártate de la puerta. Escóndete.",
-     "next": "c3_146"
+     "next": "c3_151"
     }
    ]
   },
-  "c3_145": {
+  "c3_150": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Lo intento. Oigo pasos en el muelle.",
-   "next": "c3_147"
+   "text": "Lo intento. Oigo pasos en el muelle",
+   "next": "c3_152"
   },
-  "c3_146": {
+  "c3_151": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Detrás del cuadro de luces. Ahora sí.",
-   "next": "c3_147"
+   "text": "Detrás del cuadro de luces. Ahora sí",
+   "next": "c3_152"
   },
-  "c3_147": {
+  "c3_152": {
    "type": "systemEvent",
    "chatId": "clara",
-   "text": "Se oyen sirenas. Se oye una carrera en el muelle. Se oye un portazo.",
+   "text": "Sirenas. Una carrera por el muelle. Un portazo. Silencio.",
    "delayMs": 1500,
-   "next": "c3_148"
+   "next": "c3_153"
   },
-  "c3_148": {
+  "c3_153": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
    "text": "Estoy en la puerta de las vías. ¡Clara, aquí!",
-   "next": "c3_149"
-  },
-  "c3_149": {
-   "type": "message",
-   "chatId": "redaccion",
-   "senderId": "ricardo",
-   "text": "Aldaya detenido en su casa. Pero la agente no aparece en ningún sitio.",
-   "next": "c3_150"
-  },
-  "c3_150": {
-   "type": "choice",
-   "chatId": "sombra",
-   "options": [
-    {
-     "text": "Ya no tienes a dónde ir.",
-     "next": "c3_151"
-    },
-    {
-     "text": "Dime tu nombre.",
-     "next": "c3_153"
-    }
-   ]
-  },
-  "c3_151": {
-   "type": "message",
-   "chatId": "sombra",
-   "senderId": "sombra",
-   "text": "Siempre hay a dónde ir.",
-   "next": "c3_152"
-  },
-  "c3_152": {
-   "type": "message",
-   "chatId": "sombra",
-   "senderId": "sombra",
-   "text": "Se acabó esta noche. No la nuestra.",
-   "next": "c3_155"
-  },
-  "c3_153": {
-   "type": "message",
-   "chatId": "sombra",
-   "senderId": "sombra",
-   "text": "Ni de broma.",
    "next": "c3_154"
   },
   "c3_154": {
    "type": "message",
-   "chatId": "sombra",
-   "senderId": "sombra",
-   "text": "Pero yo sí sé el tuyo.",
+   "chatId": "redaccion",
+   "senderId": "ricardo",
+   "text": "Aldaya detenido en su casa. La agente no aparece en ningún sitio",
    "next": "c3_155"
   },
   "c3_155": {
-   "type": "message",
+   "type": "choice",
    "chatId": "sombra",
-   "senderId": "sombra",
-   "text": "Ya sé quién eres. Esta vez no hay terminal que apagar.",
-   "next": "c3_156"
+   "options": [
+    {
+     "text": "Ya no tienes adónde ir.",
+     "next": "c3_156"
+    },
+    {
+     "text": "Dime tu nombre.",
+     "next": "c3_158"
+    }
+   ]
   },
   "c3_156": {
    "type": "message",
+   "chatId": "sombra",
+   "senderId": "sombra",
+   "text": "Siempre hay adónde ir.",
+   "next": "c3_157"
+  },
+  "c3_157": {
+   "type": "message",
+   "chatId": "sombra",
+   "senderId": "sombra",
+   "text": "Se acabó esta noche. No la nuestra.",
+   "next": "c3_160"
+  },
+  "c3_158": {
+   "type": "message",
+   "chatId": "sombra",
+   "senderId": "sombra",
+   "text": "Ni de broma.",
+   "next": "c3_159"
+  },
+  "c3_159": {
+   "type": "message",
+   "chatId": "sombra",
+   "senderId": "sombra",
+   "text": "Yo sí sé el tuyo.",
+   "next": "c3_160"
+  },
+  "c3_160": {
+   "type": "message",
+   "chatId": "sombra",
+   "senderId": "sombra",
+   "text": "Sé quién eres. Esta vez no habrá terminal que apagar.",
+   "next": "c3_161"
+  },
+  "c3_161": {
+   "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Cuando salgas de esto, no mires hacia atrás. Y compra otro móvil.",
+   "text": "Cuando salgas de esto no mires atrás. Y compra otro móvil",
    "next": "end_ABB"
   },
   "end_ABB": {
@@ -1363,117 +1401,124 @@
    ],
    "ending": true
   },
-  "c3_157": {
+  "c3_162": {
    "type": "condition",
    "expr": "cap1=='B' && cap2=='A' && cap3=='A'",
-   "then": "c3_158",
-   "else": "c3_171"
+   "then": "c3_163",
+   "else": "c3_177"
   },
-  "c3_158": {
+  "c3_163": {
    "type": "systemEvent",
    "time": "06:56",
    "battery": 2,
    "delayMs": 1200,
-   "next": "c3_159"
-  },
-  "c3_159": {
-   "type": "message",
-   "chatId": "clara",
-   "senderId": "clara",
-   "text": "Señal falsa enviada. Todo borrado. Salgo por las vías.",
-   "next": "c3_160"
-  },
-  "c3_160": {
-   "type": "choice",
-   "chatId": "clara",
-   "options": [
-    {
-     "text": "¿Vas bien? ¿Alguien te sigue?",
-     "next": "c3_161"
-    },
-    {
-     "text": "Perdóname, Clara. Fui yo quien contestó como tú.",
-     "next": "c3_162"
-    }
-   ]
-  },
-  "c3_161": {
-   "type": "message",
-   "chatId": "clara",
-   "senderId": "clara",
-   "text": "Nadie. Pero la noche ha sido más larga que mi vida.",
-   "next": "c3_163"
-  },
-  "c3_162": {
-   "type": "message",
-   "chatId": "clara",
-   "senderId": "clara",
-   "text": "Lo sé. Hablaremos. No hoy.",
-   "next": "c3_163"
-  },
-  "c3_163": {
-   "type": "message",
-   "chatId": "mateo",
-   "senderId": "mateo",
-   "text": "Ricardo publicó con mi nombre sin querer. Me han identificado. Vértice sabe que filtré yo.",
    "next": "c3_164"
   },
   "c3_164": {
    "type": "message",
-   "chatId": "mateo",
-   "senderId": "mateo",
-   "text": "Me han despedido. Llevo una mochila y dos mil euros. Me largo.",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "Señal falsa enviada. Todo borrado. Salgo por las vías",
    "next": "c3_165"
   },
   "c3_165": {
    "type": "choice",
-   "chatId": "mateo",
+   "chatId": "clara",
    "options": [
     {
-     "text": "Mateo, lo siento. Puedo ayudarte.",
+     "text": "¿Vas bien? ¿Te sigue alguien?",
      "next": "c3_166"
     },
     {
-     "text": "No era mi intención que pagaras tú.",
+     "text": "Perdóname, Clara. Fui yo quien contestó como tú.",
      "next": "c3_167"
     }
    ]
   },
   "c3_166": {
    "type": "message",
-   "chatId": "mateo",
-   "senderId": "mateo",
-   "text": "No. Ya me ayudaste bastante.",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "Nadie. Pero esta noche ha durado más que mi vida",
    "next": "c3_168"
   },
   "c3_167": {
    "type": "message",
-   "chatId": "mateo",
-   "senderId": "mateo",
-   "text": "Nunca lo es. Y siempre lo pago yo.",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "Lo sé. Hablaremos. Hoy no",
    "next": "c3_168"
   },
   "c3_168": {
    "type": "message",
-   "chatId": "redaccion",
-   "senderId": "ricardo",
-   "text": "Hemos ganado. Pero hemos perdido gente por el camino.",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Ricardo publicó con mi nombre en un documento. Vértice ya sabe que fui yo",
    "next": "c3_169"
   },
   "c3_169": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "No me llames. No me busques. Me hiciste creer que hablaba con una amiga.",
+   "text": "Me han despedido. Mochila y dos mil euros. Me largo",
    "next": "c3_170"
   },
   "c3_170": {
+   "type": "choice",
+   "chatId": "mateo",
+   "options": [
+    {
+     "text": "Mateo, lo siento. Puedo ayudarte.",
+     "next": "c3_171"
+    },
+    {
+     "text": "No quería que pagaras tú.",
+     "next": "c3_172"
+    }
+   ]
+  },
+  "c3_171": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "No. Ya ayudaste bastante",
+   "next": "c3_173"
+  },
+  "c3_172": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Nunca quieres. Y siempre pago yo",
+   "next": "c3_173"
+  },
+  "c3_173": {
+   "type": "message",
+   "chatId": "redaccion",
+   "senderId": "ricardo",
+   "text": "Hemos ganado. Y hemos perdido gente por el camino",
+   "next": "c3_174"
+  },
+  "c3_174": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "No me llames. No me busques",
+   "next": "c3_175"
+  },
+  "c3_175": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Me hiciste creer que hablaba con una amiga",
+   "next": "c3_176"
+  },
+  "c3_176": {
    "type": "systemEvent",
    "time": "06:58",
    "battery": 1,
    "chatId": "clara",
-   "text": "Mateo ha abandonado el chat.",
-   "delayMs": 1500,
+   "text": "Mateo ha abandonado el chat. Última conexión: ahora.",
+   "delayMs": 1800,
    "next": "end_BAA"
   },
   "end_BAA": {
@@ -1486,115 +1531,122 @@
    ],
    "ending": true
   },
-  "c3_171": {
+  "c3_177": {
    "type": "condition",
    "expr": "cap1=='B' && cap2=='A' && cap3=='B'",
-   "then": "c3_172",
-   "else": "c3_185"
+   "then": "c3_178",
+   "else": "c3_192"
   },
-  "c3_172": {
+  "c3_178": {
    "type": "systemEvent",
    "time": "06:56",
    "battery": 2,
    "delayMs": 1200,
-   "next": "c3_173"
+   "next": "c3_179"
   },
-  "c3_173": {
+  "c3_179": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Emisión abierta. Dejo el micro conectado. Yo oigo todo.",
-   "next": "c3_174"
+   "text": "Emisión abierta. Dejo el micro conectado. Yo lo oigo todo",
+   "next": "c3_180"
   },
-  "c3_174": {
+  "c3_180": {
    "type": "systemEvent",
    "chatId": "clara",
-   "text": "La emisión incluye el historial de chats. Todos leen: «Soy Clara. Luciérnaga. Dame el Archivo Cero».",
+   "text": "La emisión incluye el historial de chats. Medio país lee: «Soy Clara. Luciérnaga. Dame el Archivo Cero».",
    "delayMs": 1800,
-   "next": "c3_175"
+   "next": "c3_181"
   },
-  "c3_175": {
+  "c3_181": {
    "type": "choice",
    "chatId": "clara",
    "options": [
     {
      "text": "Clara, puedo explicarlo.",
-     "next": "c3_176"
+     "next": "c3_182"
     },
     {
      "text": "Corta la emisión. Por favor.",
-     "next": "c3_177"
+     "next": "c3_183"
     }
    ]
   },
-  "c3_176": {
+  "c3_182": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Todos lo van a oír de tu propia boca. Explícalo.",
-   "next": "c3_178"
+   "text": "Todos van a oírlo de tu boca. Explícalo",
+   "next": "c3_184"
   },
-  "c3_177": {
+  "c3_183": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "No puedo. Esto ya es del mundo.",
-   "next": "c3_178"
+   "text": "No puedo. Ya no es nuestro",
+   "next": "c3_184"
   },
-  "c3_178": {
+  "c3_184": {
    "type": "message",
    "chatId": "redaccion",
    "senderId": "ricardo",
-   "text": "Se ha filtrado el chat completo. Alguien se hizo pasar por Clara con su informante. ¿Quién es?",
-   "next": "c3_179"
+   "text": "Se ha filtrado el chat entero. Alguien se hizo pasar por Clara con su informante. ¿Quién es?",
+   "next": "c3_185"
   },
-  "c3_179": {
+  "c3_185": {
    "type": "message",
    "chatId": "redaccion",
    "senderId": "lucia",
-   "text": "Ya nadie habla de Vértice. Hablan del que contestó como Clara.",
-   "next": "c3_180"
+   "text": "Ya nadie habla de Vértice. Hablan del que contestó como Clara",
+   "next": "c3_186"
   },
-  "c3_180": {
+  "c3_186": {
    "type": "choice",
    "chatId": "mateo",
    "options": [
     {
      "text": "Mateo, escúchame.",
-     "next": "c3_181"
+     "next": "c3_187"
     },
     {
      "text": "No quería hacerte daño.",
-     "next": "c3_182"
+     "next": "c3_188"
     }
    ]
   },
-  "c3_181": {
+  "c3_187": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Lo han oído todo. Lo que yo creí. Lo que tú escondiste.",
-   "next": "c3_183"
+   "text": "Lo han oído todo. Lo que yo creí y lo que tú escondías",
+   "next": "c3_189"
   },
-  "c3_182": {
+  "c3_188": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Nunca quieres. Pero lo haces.",
-   "next": "c3_183"
+   "text": "Nunca quieres. Pero lo haces",
+   "next": "c3_189"
   },
-  "c3_183": {
+  "c3_189": {
    "type": "message",
    "chatId": "sombra",
    "senderId": "sombra",
-   "text": "Todos buscan al que contestó como Clara. Y ya sé dónde está.",
-   "next": "c3_184"
+   "text": "Todos buscan al que contestó como Clara. Yo sé dónde está.",
+   "next": "c3_190"
   },
-  "c3_184": {
+  "c3_190": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Salí. Aldaya cae. Pero la historia ya no es sobre ellos. Es sobre ti.",
+   "text": "Salí. Aldaya cae. Pero la historia ya no va de ellos",
+   "next": "c3_191"
+  },
+  "c3_191": {
+   "type": "message",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "Va de ti",
    "next": "end_BAB"
   },
   "end_BAB": {
@@ -1607,131 +1659,124 @@
    ],
    "ending": true
   },
-  "c3_185": {
+  "c3_192": {
    "type": "condition",
    "expr": "cap1=='B' && cap2=='B' && cap3=='A'",
-   "then": "c3_186",
-   "else": "c3_201"
+   "then": "c3_193",
+   "else": "c3_207"
   },
-  "c3_186": {
+  "c3_193": {
    "type": "systemEvent",
    "time": "06:56",
    "battery": 2,
    "delayMs": 1200,
-   "next": "c3_187"
-  },
-  "c3_187": {
-   "type": "message",
-   "chatId": "clara",
-   "senderId": "clara",
-   "text": "Todo borrado. Señal falsa a otra punta. Salgo.",
-   "next": "c3_188"
-  },
-  "c3_188": {
-   "type": "choice",
-   "chatId": "clara",
-   "options": [
-    {
-     "text": "¿Estás bien? ¿Necesitas algo?",
-     "next": "c3_189"
-    },
-    {
-     "text": "Gracias por confiar.",
-     "next": "c3_190"
-    }
-   ]
-  },
-  "c3_189": {
-   "type": "message",
-   "chatId": "clara",
-   "senderId": "clara",
-   "text": "Un abrazo y un baño caliente. Pero ya iré a por ello.",
-   "next": "c3_191"
-  },
-  "c3_190": {
-   "type": "message",
-   "chatId": "clara",
-   "senderId": "clara",
-   "text": "No sé si confié. Sobreviví. No es lo mismo.",
-   "next": "c3_191"
-  },
-  "c3_191": {
-   "type": "message",
-   "chatId": "mateo",
-   "senderId": "mateo",
-   "text": "No hay prensa. No hay policía. Solo tú, yo y los demás en un coche.",
-   "next": "c3_192"
-  },
-  "c3_192": {
-   "type": "message",
-   "chatId": "elena",
-   "senderId": "elena",
-   "text": "Gracias por todo. De verdad. Pero no nos digas nada de lo que sabes.",
-   "next": "c3_193"
-  },
-  "c3_193": {
-   "type": "choice",
-   "chatId": "clara",
-   "options": [
-    {
-     "text": "No me he quedado nada. Te lo juro.",
-     "next": "c3_194"
-    },
-    {
-     "text": "Sí, me quedé una copia. Por si acaso.",
-     "next": "c3_196"
-    }
-   ]
+   "next": "c3_194"
   },
   "c3_194": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "No te creo. El Archivo no se ha borrado de tu lado.",
+   "text": "Todo borrado. Señal falsa a otra punta. Salgo",
    "next": "c3_195"
   },
   "c3_195": {
-   "type": "message",
+   "type": "choice",
    "chatId": "clara",
-   "senderId": "clara",
-   "text": "Tú te quedaste una copia.",
-   "next": "c3_198"
+   "options": [
+    {
+     "text": "¿Estás bien? ¿Necesitas algo?",
+     "next": "c3_196"
+    },
+    {
+     "text": "Gracias por confiar.",
+     "next": "c3_197"
+    }
+   ]
   },
   "c3_196": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Lo sabía. Eso te hace igual que ellos.",
-   "next": "c3_197"
+   "text": "Un abrazo y un baño caliente. Ya iré a por ello",
+   "next": "c3_198"
   },
   "c3_197": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Y no sé si eso me da miedo o me da pena.",
+   "text": "No sé si confié. Sobreviví. No es lo mismo",
    "next": "c3_198"
   },
   "c3_198": {
    "type": "message",
-   "chatId": "sombra",
-   "senderId": "sombra",
-   "text": "Interesante. Quien tiene la copia ahora tiene un problema mayor que Vértice.",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "No hay prensa. No hay policía. Solo tú, yo y los demás en un coche",
    "next": "c3_199"
   },
   "c3_199": {
    "type": "message",
-   "chatId": "clara",
-   "senderId": "clara",
-   "text": "Una última pregunta, y no es retórica: ¿quién eres, realmente?",
+   "chatId": "elena",
+   "senderId": "elena",
+   "text": "Gracias por todo. De verdad. Pero no nos cuentes nada de lo que sabes. Nada",
    "next": "c3_200"
   },
   "c3_200": {
+   "type": "choice",
+   "chatId": "clara",
+   "options": [
+    {
+     "text": "No me he quedado nada. Te lo juro.",
+     "next": "c3_201"
+    },
+    {
+     "text": "Sí, me quedé una copia. Por si acaso.",
+     "next": "c3_202"
+    }
+   ]
+  },
+  "c3_201": {
+   "type": "message",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "No te creo. Tú te quedaste una copia",
+   "next": "c3_203"
+  },
+  "c3_202": {
+   "type": "message",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "Lo sabía. Eso te iguala a ellos. No sé si me da miedo o pena",
+   "next": "c3_203"
+  },
+  "c3_203": {
+   "type": "message",
+   "chatId": "sombra",
+   "senderId": "sombra",
+   "text": "Quien tiene la copia tiene un problema mayor que Vértice.",
+   "next": "c3_204"
+  },
+  "c3_204": {
+   "type": "message",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "Una última pregunta, y no es retórica",
+   "next": "c3_205"
+  },
+  "c3_205": {
+   "type": "message",
+   "chatId": "clara",
+   "senderId": "clara",
+   "text": "¿Quién eres, de verdad?",
+   "next": "c3_206"
+  },
+  "c3_206": {
    "type": "systemEvent",
    "time": "06:58",
    "battery": 1,
    "chatId": "clara",
-   "text": "Copia local del Archivo Cero detectada: 1 de 1.",
-   "delayMs": 1500,
+   "text": "Copia local del Archivo Cero detectada: 1 de 1. Nadie más la tiene.",
+   "delayMs": 1800,
    "next": "end_BBA"
   },
   "end_BBA": {
@@ -1744,124 +1789,124 @@
    ],
    "ending": true
   },
-  "c3_201": {
+  "c3_207": {
    "type": "systemEvent",
    "time": "06:56",
    "battery": 2,
    "delayMs": 1200,
-   "next": "c3_202"
+   "next": "c3_208"
   },
-  "c3_202": {
+  "c3_208": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "Emisión abierta. Audio, GPS, todo. Alguien tiene que oírme.",
-   "next": "c3_203"
+   "text": "Emisión abierta. Audio, GPS, todo. Alguien tiene que oírme",
+   "next": "c3_209"
   },
-  "c3_203": {
+  "c3_209": {
    "type": "choice",
    "chatId": "clara",
    "options": [
     {
      "text": "Clara, esconde el móvil. Sombra viene.",
-     "next": "c3_204"
+     "next": "c3_210"
     },
     {
      "text": "Resiste. Que nos oigan.",
-     "next": "c3_205"
+     "next": "c3_211"
     }
    ]
   },
-  "c3_204": {
+  "c3_210": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
-   "text": "No puedo. Ya está dentro.",
-   "next": "c3_206"
+   "text": "No puedo. Ya está dentro",
+   "next": "c3_212"
   },
-  "c3_205": {
+  "c3_211": {
    "type": "message",
    "chatId": "clara",
    "senderId": "clara",
    "text": "Hola… hola… ¿hay alguien?",
-   "next": "c3_206"
+   "next": "c3_212"
   },
-  "c3_206": {
+  "c3_212": {
    "type": "systemEvent",
    "chatId": "clara",
-   "text": "Se oyen pasos. Se oye una puerta. Se oye una respiración que no es la de Clara.",
+   "text": "Pasos. Una puerta. Una respiración que no es la de Clara.",
    "delayMs": 1800,
-   "next": "c3_207"
+   "next": "c3_213"
   },
-  "c3_207": {
+  "c3_213": {
    "type": "message",
    "chatId": "sombra",
    "senderId": "sombra",
    "text": "Gracias por la señal.",
-   "next": "c3_208"
+   "next": "c3_214"
   },
-  "c3_208": {
+  "c3_214": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
    "text": "¿Clara? ¿Clara, estás ahí? Estoy en la puerta… ¿Clara?",
-   "next": "c3_209"
+   "next": "c3_215"
   },
-  "c3_209": {
+  "c3_215": {
    "type": "systemEvent",
    "time": "06:57",
    "battery": 2,
    "chatId": "clara",
    "text": "Transmisión interrumpida. Última ubicación: Nave 12. 0 oyentes.",
    "delayMs": 1800,
-   "next": "c3_210"
+   "next": "c3_216"
   },
-  "c3_210": {
+  "c3_216": {
    "type": "choice",
    "chatId": "elena",
    "options": [
     {
      "text": "Elena, no vayas a la nave.",
-     "next": "c3_211"
+     "next": "c3_217"
     },
     {
-     "text": "Lo siento. Lo siento mucho.",
-     "next": "c3_212"
+     "text": "Lo siento. Lo siento muchísimo.",
+     "next": "c3_218"
     }
    ]
   },
-  "c3_211": {
+  "c3_217": {
    "type": "message",
    "chatId": "elena",
    "senderId": "elena",
-   "text": "¡Ya voy! ¡Ya estoy!",
-   "next": "c3_213"
+   "text": "Ya voy. Ya estoy llegando",
+   "next": "c3_219"
   },
-  "c3_212": {
+  "c3_218": {
    "type": "message",
    "chatId": "elena",
    "senderId": "elena",
-   "text": "No me pidas perdón. Dime dónde está mi hermana.",
-   "next": "c3_213"
+   "text": "No me pidas perdón. Dime dónde está mi hermana",
+   "next": "c3_219"
   },
-  "c3_213": {
+  "c3_219": {
    "type": "message",
    "chatId": "elena",
    "senderId": "elena",
-   "text": "Mateo, ¿dónde estás? Contesta. Os he perdido a los dos.",
-   "next": "c3_214"
+   "text": "Mateo, ¿dónde estás? Contesta. Os he perdido a los dos",
+   "next": "c3_220"
   },
-  "c3_214": {
+  "c3_220": {
    "type": "systemEvent",
    "time": "03:14",
    "battery": 61,
    "chatId": "mateo",
    "text": "Andén 3 · Estación Norte. Un móvil olvidado en un banco, con la pantalla encendida y sin bloqueo.",
    "alert": "Teléfono encontrado: «¿Eres tú?»",
-   "delayMs": 3000,
-   "next": "c3_215"
+   "delayMs": 3200,
+   "next": "c3_221"
   },
-  "c3_215": {
+  "c3_221": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",

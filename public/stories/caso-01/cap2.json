@@ -22,42 +22,42 @@
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Estoy en un bar de la avenida. He pedido un café y no me lo he podido beber.",
+   "text": "Estoy en un bar de la avenida. Pedí un café y no he podido ni olerlo",
    "next": "c2_4"
   },
   "c2_4": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Gracias por no mentirme antes. No sabes lo raro que es eso en esta historia.",
+   "text": "Gracias por no mentirme antes. Es raro que alguien no lo haga",
    "next": "c2_7"
   },
   "c2_5": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Estoy en un bar de la avenida. El café, sin tocar.",
+   "text": "Estoy en un bar de la avenida. El café, sin tocar",
    "next": "c2_6"
   },
   "c2_6": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Clara… hay algo que no encaja en tu forma de escribir. Pero voy a seguir adelante.",
+   "text": "Clara… hay algo en cómo escribes que no me cuadra. Pero sigo",
    "next": "c2_7"
   },
   "c2_7": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Te paso el Archivo Cero: cuatro bloques cifrados con luciérnaga.",
+   "text": "Te paso el Archivo Cero. Cuatro bloques cifrados con luciérnaga",
    "next": "c2_8"
   },
   "c2_8": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Y la primera página del contrato.",
+   "text": "Y la primera página del contrato",
    "next": "c2_9"
   },
   "c2_9": {
@@ -96,49 +96,49 @@
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "En un bar de la avenida, de espaldas a la puerta.",
+   "text": "En un bar de la avenida. De espaldas a la puerta, sí, ya sé",
    "next": "c2_12"
   },
   "c2_12": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Nadie me ha seguido. Creo.",
+   "text": "Nadie me ha seguido. Creo",
    "next": "c2_17"
   },
   "c2_13": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Por si me atrapaban: nadie puede leer el archivo entero sin la cadena.",
+   "text": "Por si me pillaban. Sin la cadena entera no se lee nada",
    "next": "c2_14"
   },
   "c2_14": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Eso salvó a Clara una vez. No sé si lo hará otra.",
+   "text": "A Clara ya le salvó el cuello una vez. No sé si dos",
    "next": "c2_17"
   },
   "c2_15": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Léelo en Fotos. Aldaya firma una vigilancia sin juez.",
+   "text": "Léelo en Fotos. Aldaya firma una vigilancia sin juez",
    "next": "c2_16"
   },
   "c2_16": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Y mira la cláusula 4: «Sombra» gestiona las filtraciones.",
+   "text": "Y la cláusula 4: «Sombra» gestiona las filtraciones",
    "next": "c2_17"
   },
   "c2_17": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "El problema mayor: no sabemos DÓNDE tienen a Clara. Sin eso, el archivo no sirve de nada.",
+   "text": "Pero el problema es otro: no sabemos DÓNDE la tienen. Sin eso el archivo no sirve de nada",
    "next": "c2_18"
   },
   "c2_18": {
@@ -151,14 +151,14 @@
    "type": "message",
    "chatId": "elena",
    "senderId": "elena",
-   "text": "Gracias por no mentirme esta mañana. He hablado con Pablo, el de la operadora.",
+   "text": "Gracias por no mentirme antes. He hablado con Pablo, el de la operadora",
    "next": "c2_21"
   },
   "c2_20": {
    "type": "message",
    "chatId": "elena",
    "senderId": "elena",
-   "text": "Me mentiste esta mañana. He hablado con Pablo, el de la operadora. Dime quién eres.",
+   "text": "Me mentiste antes y lo sé. He hablado con Pablo, el de la operadora. Dime quién eres de una vez",
    "next": "c2_21"
   },
   "c2_21": {
@@ -185,35 +185,35 @@
    "type": "message",
    "chatId": "elena",
    "senderId": "elena",
-   "text": "Dice que sacará el último ping de Clara sin que lo despidan. Casi.",
+   "text": "Dice que sacará el último ping de Clara sin que lo despidan. Casi",
    "next": "c2_23"
   },
   "c2_23": {
    "type": "message",
    "chatId": "elena",
    "senderId": "elena",
-   "text": "Me ha prometido el mapa en diez minutos.",
+   "text": "Me ha prometido el mapa en diez minutos",
    "next": "c2_26"
   },
   "c2_24": {
    "type": "message",
    "chatId": "elena",
    "senderId": "elena",
-   "text": "Ya está metido. Lo hizo por Clara.",
+   "text": "Ya está metido, tía. Lo hace por Clara",
    "next": "c2_25"
   },
   "c2_25": {
    "type": "message",
    "chatId": "elena",
    "senderId": "elena",
-   "text": "No me pidas que me quede quieta.",
+   "text": "No me pidas que me quede quieta",
    "next": "c2_26"
   },
   "c2_26": {
    "type": "message",
    "chatId": "elena",
    "senderId": "elena",
-   "text": "Antenas que captaron su móvil a las 03:14. Cada celda son 80 por 60 metros.",
+   "text": "Antenas que captaron su móvil a las 03:14. Cada celda son 80 x 60 metros",
    "imageId": "mapa_antenas",
    "next": "c2_27"
   },
@@ -226,7 +226,7 @@
    "type": "message",
    "chatId": "elena",
    "senderId": "elena",
-   "text": "Yo no lo entiendo. Dibuja tres círculos y ya está. ¿Tú lo ves?",
+   "text": "Yo ahí solo veo tres círculos. ¿Tú ves algo?",
    "next": "c2_29"
   },
   "c2_29": {
@@ -253,28 +253,28 @@
    "type": "message",
    "chatId": "elena",
    "senderId": "elena",
-   "text": "Eres mejor que yo en esto. Avísame en cuanto veas algo.",
+   "text": "Tú eres mejor en esto que yo. Avísame en cuanto veas algo",
    "next": "c2_32"
   },
   "c2_31": {
    "type": "message",
    "chatId": "elena",
    "senderId": "elena",
-   "text": "Hecho. Lo vas a tener todo en Fotos.",
+   "text": "Hecho. Lo tendrás todo en Fotos",
    "next": "c2_32"
   },
   "c2_32": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Yo tengo otra cosa. La saqué de contabilidad hace un mes.",
+   "text": "Yo tengo otra cosa. La saqué de contabilidad hace un mes",
    "next": "c2_33"
   },
   "c2_33": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Factura de una empresa de logística a Vértice. Dos naves alquiladas 72 horas.",
+   "text": "Factura de una logística a Vértice. Dos naves alquiladas 72 horas",
    "imageId": "factura_almacen",
    "next": "c2_34"
   },
@@ -287,7 +287,7 @@
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Naves 12 y 27. Una para servidores. La otra… no sé para qué.",
+   "text": "Naves 12 y 27. Una es de servidores, la otra… no sé para qué",
    "next": "c2_36"
   },
   "c2_36": {
@@ -314,21 +314,21 @@
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "De contabilidad, hace un mes. Creí que era una más. Ahora sé que no.",
+   "text": "De contabilidad, hace un mes. Creí que era una más. Qué idiota",
    "next": "c2_39"
   },
   "c2_38": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Una para servidores, seguro. La otra me da miedo pensarla. Lee los conceptos de la factura.",
+   "text": "Una de servidores, seguro. La otra me da miedo pensarla. Mira los conceptos de la factura",
    "next": "c2_39"
   },
   "c2_39": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Voy a hacer algo que no debería: te abro el canal entre Aldaya y Sombra.",
+   "text": "Voy a hacer algo que no debería. Te abro el canal de Aldaya con Sombra",
    "next": "c2_40"
   },
   "c2_40": {
@@ -341,14 +341,14 @@
    "type": "message",
    "chatId": "interceptado",
    "senderId": "directivo",
-   "text": "Informe de situación, Sombra. Quiero el móvil de Vega en mi mesa antes de las siete.",
+   "text": "Informe, Sombra. Quiero el móvil de Vega en mi mesa antes de las siete.",
    "next": "c2_42"
   },
   "c2_42": {
    "type": "message",
    "chatId": "interceptado",
    "senderId": "sombra",
-   "text": "El terminal sigue encendido. Quien lo tiene no sabe lo que hace: es lento, torpe y honesto.",
+   "text": "Terminal activo. Quien lo tiene es lento, torpe y honesto.",
    "next": "c2_43"
   },
   "c2_43": {
@@ -382,42 +382,42 @@
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Sí. Y no les gusta lo que oyen.",
+   "text": "Sí. Y no les gusta lo que oyen",
    "next": "c2_45"
   },
   "c2_45": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Sigue leyendo.",
+   "text": "Sigue leyendo",
    "next": "c2_49"
   },
   "c2_46": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Aldaya. Operaciones Especiales. El que firma.",
+   "text": "Aldaya. Operaciones Especiales. El que firma",
    "next": "c2_47"
   },
   "c2_47": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Parece que ha dormido menos que nosotros.",
+   "text": "Parece que ha dormido menos que nosotros",
    "next": "c2_49"
   },
   "c2_48": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Todo lo que hace Vértice lo es. De eso va el archivo.",
+   "text": "Todo lo que hace Vértice lo es. De eso va el archivo",
    "next": "c2_49"
   },
   "c2_49": {
    "type": "message",
    "chatId": "interceptado",
    "senderId": "sombra",
-   "text": "Ha hablado con Soler. ¿Muevo a Vega?",
+   "text": "Habla con Soler. ¿Muevo a Vega?",
    "next": "c2_50"
   },
   "c2_50": {
@@ -451,28 +451,28 @@
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Lo sé. Ahora sabemos que una de las dos es la buena.",
+   "text": "Ya. Una de las dos es la buena",
    "next": "c2_53"
   },
   "c2_53": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Hay que cruzarlo con el mapa y el plano.",
+   "text": "Hay que cruzarlo con el mapa y el plano",
    "next": "c2_56"
   },
   "c2_54": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Un poco. Y yo más que tú.",
+   "text": "Un poco. Yo más que tú",
    "next": "c2_55"
   },
   "c2_55": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Pero sigo aquí. Eso cuenta.",
+   "text": "Pero sigo aquí. Eso cuenta",
    "next": "c2_56"
   },
   "c2_56": {
@@ -486,7 +486,7 @@
    "type": "message",
    "chatId": "interceptado",
    "senderId": "directivo",
-   "text": "Plano municipal del polígono para la reubicación de emergencia. Plan B. No por correo.",
+   "text": "Plano del polígono. Plan B de reubicación. Nada por correo.",
    "imageId": "plano_sectores",
    "next": "c2_58"
   },
@@ -499,7 +499,7 @@
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Ya tenemos plano, mapa de antenas y factura. Cruza las tres.",
+   "text": "Plano, antenas, factura. Ya tenemos las tres. Cruza las tres",
    "next": "c2_60"
   },
   "c2_60": {
@@ -531,14 +531,14 @@
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Dame el sector: una letra y un número, como en las coordenadas.",
+   "text": "Dame el sector. Una letra y un número, como en las coordenadas",
    "next": "c2_64"
   },
   "c2_63": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Por eso hay que cruzar las tres cosas. El mapa dice dónde, la factura qué, y el plano cuál.",
+   "text": "Por eso hay que cruzar las tres. El mapa dice dónde, la factura qué, el plano cuál",
    "next": "c2_64"
   },
   "c2_64": {
@@ -579,49 +579,49 @@
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Nave 12. Donde están los catres y el agua. Lo dice la factura.",
+   "text": "Nave 12. Catres y agua. Lo dice la factura",
    "next": "c2_67"
   },
   "c2_67": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Entonces es ahí. Joder.",
+   "text": "Entonces es ahí. Joder",
    "next": "c2_71"
   },
   "c2_68": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Entonces vamos a por ella. Ya.",
+   "text": "Entonces vamos a por ella. Ya",
    "next": "c2_69"
   },
   "c2_69": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Pero antes necesitamos el archivo entero.",
+   "text": "Pero antes necesitamos el archivo entero",
    "next": "c2_71"
   },
   "c2_70": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Puede. Pero la 12 tiene catres, agua y una cerradura reforzada. No hay servidores con catres.",
+   "text": "Puede. Pero la 12 tiene catres, agua y cerradura reforzada. Los servidores no duermen",
    "next": "c2_71"
   },
   "c2_71": {
    "type": "message",
    "chatId": "sombra",
    "senderId": "sombra",
-   "text": "Has llegado más lejos de lo que pensaba.",
+   "text": "Has llegado más lejos de lo previsto.",
    "next": "c2_72"
   },
   "c2_72": {
    "type": "message",
    "chatId": "sombra",
    "senderId": "sombra",
-   "text": "Lo que has descubierto no sirve sin el Archivo. Y el Archivo no sirve sin ella.",
+   "text": "Sin el archivo no tienes nada. Y el archivo, sin ella, tampoco.",
    "next": "c2_73"
   },
   "c2_73": {
@@ -655,64 +655,81 @@
    "type": "message",
    "chatId": "sombra",
    "senderId": "sombra",
-   "text": "No hay trato sin el archivo.",
+   "text": "Sin archivo no hay trato.",
    "next": "c2_75"
   },
   "c2_75": {
    "type": "message",
    "chatId": "sombra",
    "senderId": "sombra",
-   "text": "Pero te adelanto: está viva.",
+   "text": "Pero te adelanto algo: está viva.",
    "next": "c2_79"
   },
   "c2_76": {
    "type": "message",
    "chatId": "sombra",
    "senderId": "sombra",
-   "text": "Eso lo dicen todos. Luego firman.",
+   "text": "Lo dicen todos. Luego firman.",
    "next": "c2_79"
   },
   "c2_77": {
    "type": "message",
    "chatId": "sombra",
    "senderId": "sombra",
-   "text": "El silencio también es respuesta.",
+   "text": "El silencio también contesta.",
    "next": "c2_78"
   },
   "c2_78": {
    "type": "message",
    "chatId": "sombra",
    "senderId": "sombra",
-   "text": "Y yo sé escucharla.",
+   "text": "Y yo sé leerlo.",
    "next": "c2_79"
   },
   "c2_79": {
    "type": "systemEvent",
    "time": "06:12",
    "battery": 35,
+   "glitch": true,
    "delayMs": 1200,
    "next": "c2_80"
   },
   "c2_80": {
-   "type": "message",
-   "chatId": "mateo",
-   "senderId": "mateo",
-   "text": "Yo he juntado los bloques. Están desordenados: cada uno apunta al anterior con un hash.",
+   "type": "ambient",
+   "chatId": "casero",
+   "senderId": "casero",
+   "text": "Señorita Vega, vino el fontanero y nadie abría. Le dejé nota. ¿Seguro que está bien?",
+   "afterMs": 20000,
    "next": "c2_81"
   },
   "c2_81": {
-   "type": "message",
-   "chatId": "mateo",
-   "senderId": "mateo",
-   "text": "El primero lleva PREV 0000. El último, la firma de Aldaya. Ordénalos.",
+   "type": "ambient",
+   "chatId": "mama",
+   "senderId": "mama",
+   "text": "Elena me dice que estáis juntas. Menos mal. Dadme un toque cuando podáis, cariño.",
+   "afterMs": 35000,
    "next": "c2_82"
   },
   "c2_82": {
-   "type": "triggerPuzzle",
-   "puzzleId": "decode",
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Ya tengo los bloques. Desordenados: cada uno apunta al anterior con un hash",
    "next": "c2_83"
   },
   "c2_83": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "El primero lleva PREV 0000. El último, la firma de Aldaya. Ordénalos",
+   "next": "c2_84"
+  },
+  "c2_84": {
+   "type": "triggerPuzzle",
+   "puzzleId": "decode",
+   "next": "c2_85"
+  },
+  "c2_85": {
    "type": "choice",
    "chatId": "mateo",
    "options": [
@@ -721,39 +738,39 @@
      "setFlags": {
       "c2i": "key"
      },
-     "next": "c2_84"
+     "next": "c2_86"
     },
     {
      "text": "Voy a ello.",
      "setFlags": {
       "c2i": "go"
      },
-     "next": "c2_85"
+     "next": "c2_87"
     }
    ]
   },
-  "c2_84": {
-   "type": "message",
-   "chatId": "mateo",
-   "senderId": "mateo",
-   "text": "La palabra de la nota de voz. Ya la tienes.",
-   "next": "c2_86"
-  },
-  "c2_85": {
-   "type": "message",
-   "chatId": "mateo",
-   "senderId": "mateo",
-   "text": "Rápido. Si Aldaya mueve a Clara, perdemos el rastro.",
-   "next": "c2_86"
-  },
   "c2_86": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "La palabra del audio. Ya la tienes",
+   "next": "c2_88"
+  },
+  "c2_87": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Rápido. Si Aldaya la mueve, perdemos el rastro",
+   "next": "c2_88"
+  },
+  "c2_88": {
    "type": "waitFor",
    "expr": "decode_ok",
    "chatId": "mateo",
    "hint": "Herramientas → Reconstrucción del Archivo Cero. Necesitas la palabra clave del audio y ordenar los 4 bloques (PREV → HASH).",
-   "next": "c2_87"
+   "next": "c2_89"
   },
-  "c2_87": {
+  "c2_89": {
    "type": "choice",
    "chatId": "mateo",
    "options": [
@@ -762,94 +779,94 @@
      "setFlags": {
       "share_dec": "sign"
      },
-     "next": "c2_88"
+     "next": "c2_90"
     },
     {
      "text": "Hay 41 nombres. Y el de Clara, con fecha de hace tres años.",
      "setFlags": {
       "share_dec": "names"
      },
-     "next": "c2_90"
+     "next": "c2_92"
     },
     {
      "text": "Mateo… tu nombre no sale. Pero lo han tachado.",
      "setFlags": {
       "share_dec": "mateo"
      },
-     "next": "c2_92"
+     "next": "c2_94"
     }
    ]
-  },
-  "c2_88": {
-   "type": "message",
-   "chatId": "mateo",
-   "senderId": "mateo",
-   "text": "Entonces es verdad. Todo.",
-   "next": "c2_89"
-  },
-  "c2_89": {
-   "type": "message",
-   "chatId": "mateo",
-   "senderId": "mateo",
-   "text": "Cuarenta y una personas. Periodistas, jueces, hasta un candidato.",
-   "next": "c2_94"
   },
   "c2_90": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Tres años. La han vigilado tres años.",
+   "text": "Entonces es verdad. Todo",
    "next": "c2_91"
   },
   "c2_91": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Cuarenta y una personas. Y nadie lo sabía.",
-   "next": "c2_94"
+   "text": "Cuarenta y una personas. Periodistas, jueces, hasta un candidato",
+   "next": "c2_96"
   },
   "c2_92": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Lo sé. Es de lo poco que me da paz.",
+   "text": "Tres años. Tres años vigilándola",
    "next": "c2_93"
   },
   "c2_93": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Aun así, me quieren fuera de juego.",
-   "next": "c2_94"
+   "text": "Cuarenta y una personas. Y nadie lo sabía",
+   "next": "c2_96"
   },
   "c2_94": {
-   "type": "condition",
-   "expr": "cap1=='A'",
-   "then": "c2_95",
-   "else": "c2_96"
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Ya. Es de lo poco que me da paz",
+   "next": "c2_95"
   },
   "c2_95": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Lo has conseguido sin mentirme. Es la primera vez en años que me fío.",
-   "next": "c2_97"
+   "text": "Aun así me quieren fuera de juego",
+   "next": "c2_96"
   },
   "c2_96": {
-   "type": "message",
-   "chatId": "mateo",
-   "senderId": "mateo",
-   "text": "Lo hemos conseguido. Pero tengo que preguntarte algo cuando acabe esto.",
-   "next": "c2_97"
+   "type": "condition",
+   "expr": "cap1=='A'",
+   "then": "c2_97",
+   "else": "c2_98"
   },
   "c2_97": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Entonces, ¿qué hacemos con esto? Tenemos dos caminos.",
-   "next": "c2_98"
+   "text": "Lo has hecho sin mentirme. Hacía años que no me fiaba de nadie",
+   "next": "c2_99"
   },
   "c2_98": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Lo hemos sacado. Pero luego tengo que preguntarte algo y no va a ser bonito",
+   "next": "c2_99"
+  },
+  "c2_99": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Vale. ¿Y ahora qué hacemos con esto? Hay dos caminos",
+   "next": "c2_100"
+  },
+  "c2_100": {
    "type": "choice",
    "chatId": "mateo",
    "options": [
@@ -858,46 +875,46 @@
      "setFlags": {
       "c2j": "slow"
      },
-     "next": "c2_99"
+     "next": "c2_101"
     },
     {
      "text": "Prefiero que decidamos con calma, aunque nos quede poco.",
      "setFlags": {
       "c2j": "calm"
      },
-     "next": "c2_101"
+     "next": "c2_103"
     }
    ]
-  },
-  "c2_99": {
-   "type": "message",
-   "chatId": "mateo",
-   "senderId": "mateo",
-   "text": "Uno: filtrar a la prensa. Ricardo publica en media hora y Vértice no podrá negar nada.",
-   "next": "c2_100"
-  },
-  "c2_100": {
-   "type": "message",
-   "chatId": "mateo",
-   "senderId": "mateo",
-   "text": "Dos: rescate silencioso a la nave 12 antes de que muevan a Clara.",
-   "next": "c2_103"
   },
   "c2_101": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Calma es lo que no tenemos.",
+   "text": "Uno: prensa. Ricardo publica en media hora y no podrán negarlo",
    "next": "c2_102"
   },
   "c2_102": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Si publicamos, entran en pánico. Si callamos, quizá lleguemos antes. O no.",
-   "next": "c2_103"
+   "text": "Dos: rescate callado a la nave 12 antes de que la muevan",
+   "next": "c2_105"
   },
   "c2_103": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Calma es lo que no tenemos",
+   "next": "c2_104"
+  },
+  "c2_104": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Si publicamos, entran en pánico. Si callamos, quizá lleguemos antes. O no",
+   "next": "c2_105"
+  },
+  "c2_105": {
    "type": "choice",
    "chatId": "mateo",
    "options": [
@@ -906,81 +923,68 @@
      "setFlags": {
       "cap2": "A"
      },
-     "next": "c2_104"
+     "next": "c2_106"
     },
     {
      "text": "Nada de prensa. Rescate silencioso a la nave 12.",
      "setFlags": {
       "cap2": "B"
      },
-     "next": "c2_106"
+     "next": "c2_108"
     }
    ]
-  },
-  "c2_104": {
-   "type": "message",
-   "chatId": "mateo",
-   "senderId": "mateo",
-   "text": "Vale. Voy a mandárselo a Ricardo desde un correo anónimo.",
-   "next": "c2_105"
-  },
-  "c2_105": {
-   "type": "message",
-   "chatId": "mateo",
-   "senderId": "mateo",
-   "text": "Si esto sale mal, saldremos juntos.",
-   "next": "c2_108"
   },
   "c2_106": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "De acuerdo. Esto se queda entre nosotros tres y Elena.",
+   "text": "Vale. Se lo mando a Ricardo desde un correo anónimo",
    "next": "c2_107"
   },
   "c2_107": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Conduce ella. Yo iré por la vía.",
-   "next": "c2_108"
+   "text": "Si sale mal, salimos juntos",
+   "next": "c2_110"
   },
   "c2_108": {
-   "type": "condition",
-   "expr": "cap2=='A'",
-   "then": "c2_109",
-   "else": "c2_110"
-  },
-  "c2_109": {
-   "type": "message",
-   "chatId": "redaccion",
-   "senderId": "ricardo",
-   "text": "…Acabo de recibir algo. Es enorme. Abro la portada.",
-   "next": "c2_111"
-  },
-  "c2_110": {
-   "type": "message",
-   "chatId": "elena",
-   "senderId": "elena",
-   "text": "Cuenta conmigo. Conduzco yo. Dame la dirección cuando la sepas.",
-   "next": "c2_111"
-  },
-  "c2_111": {
-   "type": "condition",
-   "expr": "cap1=='A' && cap2=='A'",
-   "then": "c2_112",
-   "else": "c2_113"
-  },
-  "c2_112": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "La portada saldrá a las 06:50. Si Vértice no mueve a Clara en diez minutos, tendrá que dar la cara.",
-   "next": "c2_118"
+   "text": "Vale. Entre nosotros tres y Elena",
+   "next": "c2_109"
+  },
+  "c2_109": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Conduce ella. Yo voy por la vía",
+   "next": "c2_110"
+  },
+  "c2_110": {
+   "type": "condition",
+   "expr": "cap2=='A'",
+   "then": "c2_111",
+   "else": "c2_112"
+  },
+  "c2_111": {
+   "type": "message",
+   "chatId": "redaccion",
+   "senderId": "ricardo",
+   "text": "Me acaba de llegar algo. Es ENORME. Abro portada.",
+   "next": "c2_113"
+  },
+  "c2_112": {
+   "type": "message",
+   "chatId": "elena",
+   "senderId": "elena",
+   "text": "Cuenta conmigo, conduzco yo. Dime la dirección y salgo",
+   "next": "c2_113"
   },
   "c2_113": {
    "type": "condition",
-   "expr": "cap1=='A' && cap2=='B'",
+   "expr": "cap1=='A' && cap2=='A'",
    "then": "c2_114",
    "else": "c2_115"
   },
@@ -988,12 +992,12 @@
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Cero ruido. Llego al polígono a las 06:50. No sé si es lo correcto, pero contigo me fío.",
-   "next": "c2_118"
+   "text": "Portada a las 06:50. Si no la mueven en diez minutos, tendrán que dar la cara",
+   "next": "c2_120"
   },
   "c2_115": {
    "type": "condition",
-   "expr": "cap1=='B' && cap2=='A'",
+   "expr": "cap1=='A' && cap2=='B'",
    "then": "c2_116",
    "else": "c2_117"
   },
@@ -1001,17 +1005,30 @@
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Ricardo lo ha recibido. Lo mandé como si lo enviara Clara. Es lo que querías.",
-   "next": "c2_118"
+   "text": "Cero ruido. Estoy en el polígono a las 06:50. No sé si es lo correcto, pero contigo voy",
+   "next": "c2_120"
   },
   "c2_117": {
+   "type": "condition",
+   "expr": "cap1=='B' && cap2=='A'",
+   "then": "c2_118",
+   "else": "c2_119"
+  },
+  "c2_118": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Cero prensa. Pero esto no es lo que me contó Clara. Si me usas, lo sabré.",
-   "next": "c2_118"
+   "text": "Ricardo lo tiene. Lo mandé como si fuera Clara. Era lo que querías, ¿no?",
+   "next": "c2_120"
   },
-  "c2_118": {
+  "c2_119": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Cero prensa. Pero no es lo que me dijo Clara que haríamos. Si me estás usando, lo voy a saber",
+   "next": "c2_120"
+  },
+  "c2_120": {
    "type": "choice",
    "chatId": "mateo",
    "options": [
@@ -1020,61 +1037,61 @@
      "setFlags": {
       "c2k": "look"
      },
-     "next": "c2_119"
+     "next": "c2_121"
     },
     {
      "text": "Voy a avisar a Elena de lo que viene.",
      "setFlags": {
       "c2k": "elena"
      },
-     "next": "c2_121"
+     "next": "c2_123"
     }
    ]
-  },
-  "c2_119": {
-   "type": "message",
-   "chatId": "mateo",
-   "senderId": "mateo",
-   "text": "Una furgoneta gris en el semáforo. Podrían ser ellos.",
-   "next": "c2_120"
-  },
-  "c2_120": {
-   "type": "message",
-   "chatId": "mateo",
-   "senderId": "mateo",
-   "text": "Me voy a mover.",
-   "next": "c2_122"
   },
   "c2_121": {
    "type": "message",
    "chatId": "mateo",
    "senderId": "mateo",
-   "text": "Hazlo. Y dile que no sea valiente. Que sea lista.",
+   "text": "Una furgoneta gris en el semáforo. Podrían ser ellos",
    "next": "c2_122"
   },
   "c2_122": {
    "type": "message",
-   "chatId": "interceptado",
-   "senderId": "directivo",
-   "text": "Han localizado la 12. Quiero a todos fuera del polígono en una hora, Sombra.",
-   "next": "c2_123"
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Me muevo",
+   "next": "c2_124"
   },
   "c2_123": {
    "type": "message",
-   "chatId": "sombra",
-   "senderId": "sombra",
-   "text": "Apagaré el rastreo cuando muera la batería. Siento que no hayamos podido ser amigos. Tiene doce minutos de vida.",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Hazlo. Y dile que no sea valiente, que sea lista",
    "next": "c2_124"
   },
   "c2_124": {
+   "type": "message",
+   "chatId": "interceptado",
+   "senderId": "directivo",
+   "text": "Han localizado la 12. Fuera del polígono en una hora, Sombra.",
+   "next": "c2_125"
+  },
+  "c2_125": {
+   "type": "message",
+   "chatId": "sombra",
+   "senderId": "sombra",
+   "text": "Apagado remoto cuando muera la batería. Doce minutos. No habrá nada que rastrear.",
+   "next": "c2_126"
+  },
+  "c2_126": {
    "type": "systemEvent",
    "time": "06:38",
    "battery": 21,
    "alert": "Batería 21% · Sombra programa apagado remoto",
    "delayMs": 1200,
-   "next": "c2_125"
+   "next": "c2_127"
   },
-  "c2_125": {
+  "c2_127": {
    "type": "condition",
    "expr": "cap2=='A'",
    "then": "end2_A",
