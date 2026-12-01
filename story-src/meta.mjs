@@ -1,0 +1,185 @@
+const H = (from, text, t, imageId) => (imageId ? { from, text, t, imageId } : { from, text, t })
+export const meta = {
+  id: 'caso-01',
+  title: 'Caso 01 — Última Conexión: 03:14',
+  synopsis: 'Encuentras el móvil encendido de Clara Vega, periodista desaparecida hace dos horas, en un andén vacío. Investigaba a Vértice Seguridad por espionaje ilegal. Alguien te escribe creyendo que eres ella.',
+  genre: 'Thriller · Found Phone',
+  duration: '≈ 60–90 min · 3 capítulos · 8 finales',
+  initial: { time: '05:12', battery: 61, gallery: ['ticket_cafe', 'foto_anden', 'foto_clara', 'horarios_tren', 'pizarra_redaccion', 'postit'], notes: ['caja', 'pendientes', 'compra', 'titular', 'recordatorios', 'ideas', 'cumple'] },
+  calls: [
+    { who: 'mateo', dir: 'missed', when: 'Hoy', t: '04:58' }, { who: 'mateo', dir: 'missed', when: 'Hoy', t: '04:22' }, { who: 'mateo', dir: 'missed', when: 'Hoy', t: '03:31' },
+    { who: 'mateo', dir: 'out', when: 'Hoy', t: '03:12', dur: '0:41' }, { who: 'mama', dir: 'missed', when: 'Hoy', t: '01:09' },
+    { who: 'mateo', dir: 'in', when: 'Ayer', t: '23:58', dur: '0:12' }, { who: 'elena', dir: 'out', when: 'Ayer', t: '22:41', dur: '6:04' },
+    { who: 'mama', dir: 'missed', when: 'Ayer', t: '22:15' }, { who: 'mama', dir: 'missed', when: 'Ayer', t: '21:02' }, { who: 'lucia', dir: 'in', when: 'Ayer', t: '19:30', dur: '3:12' },
+  ],
+  characters: [
+    { id: 'mateo', name: 'Mateo Soler', role: 'Informante de Vértice', color: '#f59e0b', contact: true, status: 'En línea · nervioso',
+      bio: 'Ingeniero de sistemas en Vértice Seguridad. Filtró a Clara durante meses la existencia del «Archivo Cero». Asustado, impulsivo, leal… hasta cierto punto.',
+      statuses: [
+        { when: "cap2=='B' && cap1=='B'", text: 'No se fía de ti. Aún así, sigue ahí.' },
+        { when: "cap1=='B' && cap2=='A'", text: 'Furioso. Sabe quién eres.' },
+        { when: "cap1=='A' && cap2=='A'", text: 'Contigo hasta el final.' },
+        { when: "cap1=='A' && cap2=='B'", text: 'Preparando el rescate contigo.' },
+        { when: "cap1=='B'", text: 'Cree que habla con Clara… con dudas.' },
+        { when: "cap1=='A'", text: 'Confía en ti, con reservas.' },
+      ] },
+    { id: 'elena', name: 'Elena Vega', role: 'Hermana de Clara', color: '#ec4899', contact: true, status: 'Escribiendo desde casa de su madre',
+      bio: 'Profesora de instituto. Es la única persona a la que Clara le cuenta cosas… a medias. No sabe nada de Vértice.',
+      statuses: [
+        { when: "cap2=='A'", text: 'Pendiente de la portada de El Faro.' },
+        { when: "cap2=='B'", text: 'En el coche, camino del polígono.' },
+        { when: "elena_knows=='true'", text: 'Asustada, pero te cree.' },
+        { when: "elena_knows=='lied'", text: 'Sospecha que algo no va bien.' },
+      ] },
+    { id: 'sombra', name: 'Número Oculto', role: 'Agente «Sombra» · Vértice', color: '#ef4444', contact: true, status: 'Último acceso: ahora',
+      bio: 'Jefa de Operaciones Especiales sobre el terreno. Nadie conoce su nombre. Rastrea este móvil desde que se apagó la señal de Clara.',
+      statuses: [{ when: "cap2=='A'", text: 'Su cliente la presiona. Cada vez más imprudente.' }, { when: "cap2=='B'", text: 'Calla. Eso es peor.' }] },
+    { id: 'clara', name: 'Clara Vega', role: 'Periodista · El Faro', color: '#14b8a6', contact: true, status: 'Sin señal desde las 03:14',
+      bio: 'Reportera de investigación. Lleva tres años detrás de Vértice Seguridad. Su regla: nunca confiar a nadie la única copia de nada.',
+      statuses: [{ when: 'cap3', text: 'Conectada desde un terminal temporal.' }] },
+    { id: 'ricardo', name: 'Ricardo Fuentes', role: 'Redactor jefe · El Faro', color: '#60a5fa', status: 'Cierre a las 8:00' },
+    { id: 'lucia', name: 'Lucía Prado', role: 'Redactora · El Faro', color: '#a78bfa', status: '—' },
+    { id: 'pablo', name: 'Pablo', role: 'Amigo de Clara · Técnico en operadora', color: '#34d399', status: '—' },
+    { id: 'nuria', name: 'Nuria', role: 'Amiga de Clara', color: '#fb7185', status: '—' },
+    { id: 'mama', name: 'Mamá', role: 'Madre de Clara y Elena', color: '#f472b6', contact: true, status: 'Preocupada. Sin dormir.', bio: 'Vive en el barrio de siempre. Hace la tarta de manzana de los domingos. No sabe a qué se dedica Clara «de verdad».' },
+    { id: 'banco', name: 'Banco Meridian', role: 'Alertas SMS', color: '#64748b', status: '—' },
+    { id: 'casero', name: 'Sr. Anselmo', role: 'Casero', color: '#a3a3a3', status: '—' },
+    { id: 'marta', name: 'Marta', role: 'Compañera de piso de Clara', color: '#22d3ee', status: '—' },
+    { id: 'directivo', name: 'R. Aldaya', role: 'Director de Operaciones Especiales · Vértice', color: '#fbbf24', status: '—' },
+  ],
+  chats: [
+    { id: 'mateo', title: 'Mateo Soler', kind: 'active', contactId: 'mateo', unlocked: true, history: [
+      H('mateo', 'El jueves te paso lo que tengo. No lo escribo aquí.', 'Hace 2 días'), H('clara', 'Vale. Llevo yo la grabadora.', 'Hace 2 días'),
+      H('mateo', 'Mañana a las 23:30. Mesa de siempre.', 'Ayer'), H('clara', 'Llevaré café. No traigas nada encima.', 'Ayer')] },
+    { id: 'elena', title: 'Elena ❤', kind: 'active', contactId: 'elena', unlocked: true, history: [
+      H('elena', '¿Qué tal el lunes? Me has dejado en visto 😤', 'Hace 2 días'),
+      H('clara', 'Lo siento, estoy hasta arriba con lo de siempre. ¿Mamá bien?', 'Hace 2 días'),
+      H('elena', 'Mamá bien. Quiere que vayamos las dos el domingo. Hará tarta.', 'Hace 2 días'),
+      H('clara', 'Tarta de manzana. Cuenta conmigo.', 'Hace 2 días'),
+      H('elena', 'Gracias por el café de hoy, hermanita. Qué bien se está contigo cuando no hablas de trabajo.', 'Ayer 22:10'),
+      H('elena', 'Por cierto, me he quedado con el ticket del Café Andén, por si lo quieres para tus gastos. Qué manía la tuya de sentarte siempre en la misma mesa.', 'Ayer 22:12'),
+      H('clara', 'La 14, la que da a las vías. No es manía: es mi regla para las claves.', 'Ayer 22:13'),
+      H('elena', 'A ver, cuéntame esa regla genial. Nadie la adivinaría 😂', 'Ayer 22:13'),
+      H('clara', 'Número de mesa y, detrás, los minutos de la hora a la que nos sentamos. No los del cobro, que esos cambian. Mesa y minutos. Jamás se lo cuentes a nadie.', 'Ayer 22:15'),
+      H('elena', 'Mi boca es una tumba. Te quiero, pesada.', 'Ayer 22:15'),
+      H('clara', 'Y yo a ti. Voy a ver a una fuente. Mañana te llamo.', 'Ayer 22:41'),
+      H('elena', 'Ten cuidado. Siempre te lo digo.', 'Ayer 22:42')] },
+    { id: 'mama', title: 'Mamá', kind: 'readonly', contactId: 'mama', unlocked: true, unread: 2, history: [
+      H('mama', 'Hija, ¿vienes el domingo? Hago tu tarta 🍎', 'Hace 2 días'), H('clara', 'Claro, mamá. Llevo yo el vino.', 'Hace 2 días'),
+      H('mama', 'No traigas vino, trae a esa amiga tuya tan simpática.', 'Hace 2 días'), H('clara', 'Mamá, no tengo ninguna amiga simpática 😂', 'Hace 2 días'),
+      H('mama', 'Hija, la cena se enfría. ¿Vienes?', 'Ayer 21:00'),
+      H('mama', 'Te he llamado dos veces. Contesta cuando puedas, cariño.', 'Ayer 22:15'),
+      H('mama', 'Hija, es la una y pico. No me gusta que no cojas el teléfono. Besos y cuídate.', 'Hoy 01:10')] },
+    { id: 'banco', title: 'Banco Meridian', subtitle: 'Alertas SMS', kind: 'readonly', unlocked: true, unread: 2, history: [
+      H('banco', 'MERIDIAN: Compra 34,90 EUR SUPERMERCADO DIA. Saldo 1.204,33 EUR.', 'Hace 2 días 09:12'),
+      H('banco', 'MERIDIAN: Recibo 62,10 EUR ELECTRICA NORTE. Saldo 1.142,23 EUR.', 'Ayer 14:03'),
+      H('banco', 'MERIDIAN: Retención 12,10 EUR CAFE ANDEN. Aut. 449313. Hora 20:09.', 'Ayer 20:09'),
+      H('banco', 'MERIDIAN: Cargo 12,10 EUR CAFE ANDEN. Saldo 1.130,13 EUR. Hora 21:47.', 'Ayer 21:47'),
+      H('banco', 'MERIDIAN SEGURIDAD: Nuevo inicio de sesión en tu banca online desde un dispositivo desconocido (Madrid, 02:51). Si no has sido tú, llama al 900 100 200.', 'Hoy 02:51'),
+      H('banco', 'MERIDIAN SEGURIDAD: Se han bloqueado temporalmente tus tarjetas por actividad inusual.', 'Hoy 03:02')] },
+    { id: 'casero', title: 'Sr. Anselmo (casero)', kind: 'readonly', contactId: 'casero', unlocked: true, unread: 1, history: [
+      H('casero', 'Buenas, Clara. El fontanero viene el sábado a las 10. ¿Estará usted?', 'Hace 2 días'),
+      H('clara', 'No estaré. Deje la llave a Marta, por favor.', 'Hace 2 días'),
+      H('casero', 'Hay un paquete para usted en portería. Lo guardo.', 'Ayer 17:30'),
+      H('clara', 'Gracias, Anselmo. Lo recojo el lunes.', 'Ayer 17:41'),
+      H('casero', 'Han venido dos señores preguntando por usted. Les dije que no sabía nada. ¿Todo bien?', 'Hoy 04:30')] },
+    { id: 'piso', title: 'Marta (piso)', kind: 'readonly', contactId: 'marta', unlocked: true, unread: 1, history: [
+      H('marta', '¿Te acordaste de comprar café?', 'Ayer 18:20'), H('clara', 'Sí, y pilas para la grabadora.', 'Ayer 18:22'),
+      H('marta', 'Eres la mejor. Yo pago la luz este mes.', 'Ayer 18:22'), H('clara', 'Trato. Hoy llegaré tarde, no me esperes.', 'Ayer 18:30'),
+      H('marta', 'Clara, son las cinco y no estás en casa. Dime que estás en la redacción.', 'Hoy 05:02')] },
+    { id: 'redaccion', title: 'El Faro · Redacción', subtitle: '14 participantes', kind: 'readonly', unlocked: true, history: [
+      H('ricardo', 'Reunión de portada a las 17:30. Puntuales, por favor.', 'Hace 2 días'),
+      H('lucia', 'Quién ha puesto la cafetera a 30 grados otra vez 😑', 'Hace 2 días'),
+      H('clara', 'Culpable. Me la llevo de dote.', 'Hace 2 días'),
+      H('ricardo', 'Clara, ¿cómo va lo de Vértice? Necesito algo sólido antes del cierre del viernes. Algo que aguante abogados.', 'Ayer 17:40'),
+      H('clara', 'Tengo a un informante dentro y un nombre: Archivo Cero. Sólido, Ricardo. Sólido de verdad.', 'Ayer 17:44'),
+      H('lucia', 'Cuidado con los de gris que preguntaron por ti en recepción. Dijeron que eran de «mantenimiento informático».', 'Ayer 18:10'),
+      H('ricardo', 'Nadie te ha pedido ser mártir, Vega. Ve con calma.', 'Ayer 18:12'),
+      H('clara', 'Tranquilos. Esta noche cierro la reunión y os lo cuento todo.', 'Ayer 18:15'),
+      H('lucia', 'Te dejo la foto de la pizarra por si acaso.', 'Ayer 18:20', 'pizarra_redaccion')] },
+    { id: 'grupo_amigos', title: 'Cena Viernes 🍷', subtitle: 'Clara, Pablo, Nuria, Elena', kind: 'readonly', unlocked: true, history: [
+      H('nuria', 'Vuelvo a organizar cena. ¿Quién se apunta? Viernes en mi casa.', 'Hace 5 días'),
+      H('pablo', 'Yo llevo el vino. Y sí, aguanto otra vez la turra de la operadora.', 'Hace 5 días'),
+      H('nuria', 'A las 22:00. Clara, no me falles otra vez.', 'Hace 5 días'),
+      H('clara', 'Voy a intentarlo. Trabajo, ya sabéis. Por cierto: si algún día desaparezco, mi mochila de emergencia está en la consigna 318 de la estación 😂', 'Hace 5 días'),
+      H('pablo', 'Anotado. Consigna 318. Sabes que pareces una peli mala, ¿no?', 'Hace 5 días'),
+      H('nuria', 'No bromees con eso, tonta 😒', 'Hace 5 días'),
+      H('clara', 'La mitad en broma. Besos, pesados.', 'Hace 5 días'),
+      H('elena', 'Como siempre, tiene razón en la mitad 😅', 'Hace 5 días'),
+      H('pablo', 'Este fin de semana me toca guardia en la operadora. Si alguien necesita rastrear un móvil, ya sabéis 😂', 'Hace 2 días'),
+      H('nuria', 'Hoy, vino y cero trabajo. Prohibido hablar de periodismo.', 'Ayer 19:00')] },
+    { id: 'sombra', title: 'Número Oculto', kind: 'active', contactId: 'sombra' },
+    { id: 'interceptado', title: 'CANAL V-OPS // interceptado', subtitle: 'Aldaya ⇄ Sombra', kind: 'intercepted' },
+    { id: 'clara', title: 'Terminal de Emergencia', kind: 'active', contactId: 'clara' },
+  ],
+  notes: [
+    { id: 'caja', title: 'Caja Fuerte', pin: '1409', puzzleId: 'pin', body:
+`CAJA FUERTE — si lees esto, alguien me ha encontrado.
+
+• Mi contacto dentro de Vértice es Mateo Soler. Tiene el ARCHIVO CERO: cuatro bloques cifrados. Lo dividió él para que nadie pueda copiarlo entero.
+• La palabra para abrirlo la grabé en una nota de voz. Me la mandé a mí misma, y a él, a las 03:14.
+• Los que mandan: R. Aldaya (Operaciones Especiales). En la calle: una agente que llaman «Sombra». Siguen móviles. Rastrean todo.
+• No fiarse de nadie con corbata. Ni de nadie demasiado amable.
+• Elena no sabe nada. Sacadla de esto.
+• Si la cosa se pone fea: consigna de la estación. Lo de siempre.` },
+    { id: 'pendientes', title: 'Pendientes', body:
+`— Llamar a Mateo (NO desde el móvil de la redacción)
+— Domingo: cumple de mamá. Comprar tarta.
+— Ricardo: cuadrar portada del 14
+— Reunión M.S. · 23:30 · Café Andén · mesa de siempre
+— Cambiar de móvil. Otra vez.` },
+    { id: 'compra', title: 'Lista de la compra', body: 'Leche · pilas AA para la grabadora · café en grano · tarta de manzana · bolsas de basura · recordar: la mochila sigue en la consigna, revisar si caduca la tarjeta.' },
+    { id: 'titular', title: 'Borrador · titular', body: 'VÉRTICE ESPÍA A 41 PERSONAS SIN AUTORIZACIÓN JUDICIAL\n\nEntradilla: Una empresa de seguridad privada habría interceptado las comunicaciones de periodistas, jueces y un candidato durante tres años.\n\nFALTA: fuente documental. M.S. promete el Archivo Cero. Pedir a Ricardo abogado de guardia.' },
+    { id: 'recordatorios', title: 'Recordatorios', body: '— ITV del coche (caduca el 20)\n— Pagar recibo de la luz (Meridian)\n— Llamar a Anselmo por el grifo\n— Dentista, jueves 17:00\n— Sacar dinero para el regalo de mamá' },
+    { id: 'ideas', title: 'Ideas de reportaje', body: '• Las Eras: antes eran huertas. Ahora, naves, vallas y un último tren a las 03:20.\n• Los guardias de seguridad que cobran en B.\n• La cafetería del andén 3: ¿quién la usa a las tres de la madrugada?\n• Una crónica sobre las luciérnagas que quedan en el parque. (Esto es solo para mí.)' },
+    { id: 'cumple', title: 'Cumple de mamá', body: 'Domingo, comida a las 14:30. Regalo: bufanda azul (Elena paga la mitad). Llevar tarta de la pastelería de abajo si la de mamá se quema (se quema siempre).' },
+    { id: 'rastro', title: 'Rastro: sector C4', body: 'Triangulación resuelta: sector C4 del polígono Las Eras, NAVE 12. Aquí retienen a Clara (catres, agua, menús, cerradura reforzada y puerta de emergencia). La nave 27 es el centro de servidores.' },
+    { id: 'archivo', title: 'Archivo Cero (descifrado)', body: 'CABECERA: contrato de vigilancia encubierta, objetivo C. Vega.\nTRANSFERENCIAS: 2.310.000 € vía pantalla Ferrer & Cía.\nVIGILADOS: 41 personas, entre ellas 7 periodistas, 3 jueces y 1 candidato.\nFIRMA: R. Aldaya. Autorización judicial: NULA.' },
+    { id: 'ultima', title: 'Para quien encuentre esto', body: 'Si estás leyendo esto, es que sigues aquí. Gracias por quedarte. Ahora te toca a ti decidir qué hacemos con lo que sabemos. — C.' },
+  ],
+  images: [
+    { id: 'ticket_cafe', title: 'Ticket · Café Andén', caption: 'Ticket de cafetería encontrado en la galería. Fíjate en cada hora y en la mesa.' },
+    { id: 'foto_anden', title: 'Andén 3 · 03:14', caption: 'Foto tomada a las 03:14. El reloj del andén marca la hora exacta.' },
+    { id: 'foto_clara', title: 'Clara y Elena', caption: 'Cumpleaños de su madre. Último selfie compartido.' },
+    { id: 'captura_sombra', title: 'Captura · Tracker V4.2', caption: 'Captura de pantalla del sistema de rastreo de Vértice.' },
+    { id: 'doc_contrato', title: 'Contrato · Archivo Cero (parcial)', caption: 'Página 1 del expediente. Partes tachadas.' },
+    { id: 'factura_almacen', title: 'Factura · Logística Norte', caption: 'Factura de alquiler de naves enviada por Mateo.' },
+    { id: 'mapa_antenas', title: 'Mapa de antenas', caption: 'Triangulación histórica del móvil de Clara. Cada celda 80×60 m.' },
+    { id: 'plano_sectores', title: 'Plano de sectores · Las Eras', caption: 'Plano municipal del polígono, mismo cuadrante que cartografía de telefonía.' },
+    { id: 'horarios_tren', title: 'Captura · Cercanías nocturnos', caption: 'Horarios de la estación. «Las Eras» está subrayado a mano.' },
+    { id: 'pizarra_redaccion', title: 'Pizarra de la redacción', caption: 'Foto del viernes por la tarde. «Vértice — Clara — lo gordo».' },
+    { id: 'postit', title: 'Post-it', caption: 'Recordatorios personales de Clara.' },
+    { id: 'plano_almacen', title: 'Plano de la nave 12', caption: 'Planta con cámaras, rondas y salidas.' },
+  ],
+  audios: [
+    { id: 'voz_clara', title: 'Nota de voz · 03:14', seconds: 24, corruptFrom: 4, flag: 'audio_ok',
+      words: 'Mateo, si oyes esto ya me han encontrado. Vértice no solo pincha teléfonos: guardan copia de todo. La prueba está bajo una palabra que solo tú y yo conocemos: LUCIÉRNAGA. Si no vuelvo, ábrelo con ella. Elena no sabe nada, no la metas. Perdóname.'.split(' ') },
+  ],
+  puzzles: [
+    { id: 'pin', type: 'pin', title: 'Caja Fuerte', pin: '1409', flag: 'pin_ok', found: 'Has abierto la Caja Fuerte de Clara.', hint: 'Clara usaba una regla personal para sus claves. Búscala en lo que le contó a Elena y aplícala al ticket del Café Andén.' },
+    { id: 'audio', type: 'audio', title: 'Limpiador de audio', audioId: 'voz_clara', freq: 62, gain: 38, tol: 6, flag: 'audio_ok', found: 'La nota de voz ya es legible: la palabra clave está en Fotos/Mensajes.' },
+    { id: 'tri', type: 'triangulate', title: 'Triangulación visual', answer: 'C4', images: ['factura_almacen', 'mapa_antenas', 'plano_sectores'], flag: 'tri_ok', rewardNote: 'rastro', found: 'Sector localizado. Nueva nota: Rastro.' },
+    { id: 'decode', type: 'decode', title: 'Reconstrucción del Archivo Cero', keyword: 'LUCIERNAGA', order: ['C', 'A', 'B', 'D'], flag: 'decode_ok', rewardNote: 'archivo', found: 'Archivo Cero descifrado. Nueva nota.', blocks: [
+      { id: 'A', title: 'TRANSFERENCIAS', prev: '3E77', hash: '5D2F', body: 'TRF 2.310.000 EUR · PANTALLA: FERRER&CIA · REF V-OPE/CV' },
+      { id: 'B', title: 'LISTADO DE VIGILADOS', prev: '5D2F', hash: 'A81C', body: '41 REGISTROS · 7 PERIODISTAS · 3 JUECES · 1 CANDIDATO' },
+      { id: 'C', title: 'CABECERA / CONTRATO', prev: '0000', hash: '3E77', body: 'AF310C77 · VÉRTICE//OP-CERO · OBJ: VEGA,C. · NIVEL 0' },
+      { id: 'D', title: 'FIRMA Y AUTORIZACIÓN', prev: 'A81C', hash: 'F0B4', body: 'FIRMA: R.ALDAYA · AUTORIZ. JUDICIAL: NULA · FIN DE CADENA' } ] },
+    { id: 'extract', type: 'extract', title: 'Extracción de 3 capas', code: '318', freq: 74, exit: 'S3', images: ['plano_almacen'], flag: 'extract_ok', found: 'Puerta de emergencia abierta.' },
+  ],
+  chapters: [
+    { id: 'cap1', file: 'cap1.json', title: 'El Terminal', subtitle: '05:12' },
+    { id: 'cap2', file: 'cap2.json', title: 'Rastro Digital', subtitle: '05:58' },
+    { id: 'cap3', file: 'cap3.json', title: 'Última Conexión', subtitle: '06:41' },
+  ],
+  branchLabels: { '1': { A: 'Verdad a Mateo', B: 'Suplantas a Clara' }, '2': { A: 'Filtras a la prensa', B: 'Rescate silencioso' }, '3': { A: 'Borrado y señal falsa', B: 'Transmisión en vivo' } },
+  endings: [
+    { code: 'AAA', title: 'Luz Pública', tone: 'Esperanza', summary: 'Dijiste la verdad, lo hiciste público y borraste tu rastro. Vértice cae a plena luz del día; Clara vive, y tú desapareces del mapa.' },
+    { code: 'AAB', title: 'En Directo', tone: 'Catarsis', summary: 'Verdad, prensa y transmisión abierta. Todo el país escuchó el final en directo. Costó caro, pero nadie podrá negarlo.' },
+    { code: 'ABA', title: 'Silencio Compartido', tone: 'Ambiguo', summary: 'Rescate limpio, sin ruido y sin huella. Clara está a salvo; Vértice, intacta. Alguien tiene que seguir vigilando.' },
+    { code: 'ABB', title: 'Cuenta Atrás', tone: 'Tensión', summary: 'La policía llega guiada por tu señal. Aldaya cae, pero Sombra escapa. Y ya sabe quién eres.' },
+    { code: 'BAA', title: 'Traición Pública', tone: 'Amargo', summary: 'Mentiste a Mateo y lo publicaste todo. Clara se salva, pero el precio de la verdad lo pagó quien confió en ti.' },
+    { code: 'BAB', title: 'Eco', tone: 'Caos', summary: 'La emisión en directo revela también tu suplantación. La historia ya no es sobre Vértice: es sobre ti.' },
+    { code: 'BBA', title: 'Doble Fondo', tone: 'Inquietante', summary: 'Mentiste, ocultaste, borraste. Clara vive, pero ahora tú tienes el Archivo Cero. Y ella lo sabe.' },
+    { code: 'BBB', title: 'Última Conexión', tone: 'Tragedia', summary: 'Mentira, silencio y una señal abierta. Sombra llegó primero. Esta noche, otro móvil aparecerá encendido en un andén.' },
+  ],
+}

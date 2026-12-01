@@ -1,0 +1,1045 @@
+{
+ "id": "cap1",
+ "title": "El Terminal",
+ "start": "c1_1",
+ "nodes": {
+  "c1_1": {
+   "type": "systemEvent",
+   "time": "05:12",
+   "battery": 61,
+   "chatId": "mateo",
+   "text": "Andén 3 · Estación Norte. Un móvil olvidado en un banco, con la pantalla encendida y sin bloqueo.",
+   "alert": "Teléfono encontrado: «Clara V.»",
+   "delayMs": 1500,
+   "next": "c1_2"
+  },
+  "c1_2": {
+   "type": "systemEvent",
+   "chatId": "mateo",
+   "text": "Última actividad registrada: 03:14. Hace casi dos horas.",
+   "delayMs": 1800,
+   "next": "c1_3"
+  },
+  "c1_3": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Clara.",
+   "next": "c1_4"
+  },
+  "c1_4": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Clara, por lo que más quieras. Llevo dos horas llamándote.",
+   "next": "c1_5"
+  },
+  "c1_5": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Dime solo que estás bien.",
+   "next": "c1_6"
+  },
+  "c1_6": {
+   "type": "choice",
+   "chatId": "mateo",
+   "options": [
+    {
+     "text": "No soy Clara. He encontrado este móvil en la estación.",
+     "setFlags": {
+      "opening": "honest"
+     },
+     "next": "c1_7"
+    },
+    {
+     "text": "Soy yo. Estoy bien.",
+     "setFlags": {
+      "opening": "bluff"
+     },
+     "next": "c1_9"
+    },
+    {
+     "text": "¿Quién eres tú?",
+     "setFlags": {
+      "opening": "ask"
+     },
+     "next": "c1_11"
+    }
+   ]
+  },
+  "c1_7": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "…",
+   "next": "c1_8"
+  },
+  "c1_8": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "No. Eso es justo lo que escribiría alguien que la tiene.",
+   "next": "c1_13"
+  },
+  "c1_9": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Gracias a Dios.",
+   "next": "c1_10"
+  },
+  "c1_10": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Espera. Clara no dice «estoy bien». Clara dice «resúmelo».",
+   "next": "c1_13"
+  },
+  "c1_11": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Mateo. Mateo Soler. ¿De verdad no lo sabes?",
+   "next": "c1_12"
+  },
+  "c1_12": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Entonces o estás fingiendo, o no eres ella.",
+   "next": "c1_13"
+  },
+  "c1_13": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Vértice sabe lo de anoche. Mi acceso al servidor caducó a las 02:50.",
+   "next": "c1_14"
+  },
+  "c1_14": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Alguien cerró la puerta detrás de mí.",
+   "next": "c1_15"
+  },
+  "c1_15": {
+   "type": "choice",
+   "chatId": "mateo",
+   "options": [
+    {
+     "text": "¿Vértice? ¿Qué es Vértice?",
+     "setFlags": {
+      "q1": "what"
+     },
+     "next": "c1_16"
+    },
+    {
+     "text": "Cálmate. Respira y cuéntamelo despacio.",
+     "setFlags": {
+      "q1": "calm"
+     },
+     "next": "c1_18"
+    },
+    {
+     "text": "¿Qué pasó exactamente a las 02:50?",
+     "setFlags": {
+      "q1": "time"
+     },
+     "next": "c1_20"
+    }
+   ]
+  },
+  "c1_16": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Una empresa de seguridad. Y mucho más que eso.",
+   "next": "c1_17"
+  },
+  "c1_17": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "No me hagas explicarlo por aquí.",
+   "next": "c1_22"
+  },
+  "c1_18": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Vale. Vale. Tienes razón. Respiro.",
+   "next": "c1_19"
+  },
+  "c1_19": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Fuimos a la reunión. Ella grabó. Y desde entonces, nada.",
+   "next": "c1_22"
+  },
+  "c1_20": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Me desconectaron del servidor interno. A mí y a nadie más.",
+   "next": "c1_21"
+  },
+  "c1_21": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Eso solo pasa cuando alguien pide mi cabeza.",
+   "next": "c1_22"
+  },
+  "c1_22": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Mira, sea quien seas: tengo que saber si puedo hablar contigo.",
+   "next": "c1_23"
+  },
+  "c1_23": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Clara guardaba todo en la nota «Caja Fuerte». Tiene PIN.",
+   "next": "c1_24"
+  },
+  "c1_24": {
+   "type": "choice",
+   "chatId": "mateo",
+   "options": [
+    {
+     "text": "Dame un minuto, voy a revisar el teléfono.",
+     "setFlags": {
+      "investigates": "yes"
+     },
+     "next": "c1_25"
+    },
+    {
+     "text": "No sé cómo se abre esa nota.",
+     "setFlags": {
+      "investigates": "help"
+     },
+     "next": "c1_26"
+    },
+    {
+     "text": "¿Y si no consigo abrirla?",
+     "setFlags": {
+      "investigates": "doubt"
+     },
+     "next": "c1_28"
+    }
+   ]
+  },
+  "c1_25": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Rápido. Cada minuto que ese móvil está encendido, alguien más sabe dónde está.",
+   "next": "c1_30"
+  },
+  "c1_26": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Clara tenía una regla personal para las claves. Se la contó a alguien de su familia.",
+   "next": "c1_27"
+  },
+  "c1_27": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Mira lo que escribió a los suyos. Y el ticket que guardaba.",
+   "next": "c1_30"
+  },
+  "c1_28": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Entonces me largo y borro este número.",
+   "next": "c1_29"
+  },
+  "c1_29": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Pero creo que puedes. Mira sus chats y sus fotos.",
+   "next": "c1_30"
+  },
+  "c1_30": {
+   "type": "triggerPuzzle",
+   "puzzleId": "pin",
+   "next": "c1_31"
+  },
+  "c1_31": {
+   "type": "message",
+   "chatId": "elena",
+   "senderId": "elena",
+   "text": "¿Clara? ¿¿Clara?? Mamá me ha llamado llorando. Dice que no has dormido en casa.",
+   "next": "c1_32"
+  },
+  "c1_32": {
+   "type": "message",
+   "chatId": "elena",
+   "senderId": "elena",
+   "text": "Son las cinco y media. ¿Dónde estás?",
+   "next": "c1_33"
+  },
+  "c1_33": {
+   "type": "choice",
+   "chatId": "elena",
+   "options": [
+    {
+     "text": "Soy otra persona. He encontrado el móvil de tu hermana en la estación. No te asustes.",
+     "setFlags": {
+      "elena_knows": "true"
+     },
+     "next": "c1_34"
+    },
+    {
+     "text": "Estoy bien, Elena. Es trabajo. No te preocupes.",
+     "setFlags": {
+      "elena_knows": "lied"
+     },
+     "next": "c1_36"
+    },
+    {
+     "text": "¿Te suena que Clara tuviera alguna regla para sus claves?",
+     "setFlags": {
+      "elena_knows": "true"
+     },
+     "next": "c1_38"
+    }
+   ]
+  },
+  "c1_34": {
+   "type": "message",
+   "chatId": "elena",
+   "senderId": "elena",
+   "text": "…¿Qué? ¿Está herida? ¡Dime algo!",
+   "next": "c1_35"
+  },
+  "c1_35": {
+   "type": "message",
+   "chatId": "elena",
+   "senderId": "elena",
+   "text": "Vale. Respiro. Pregunta lo que necesites. Tengo sus chats, sus cosas…",
+   "next": "c1_40"
+  },
+  "c1_36": {
+   "type": "message",
+   "chatId": "elena",
+   "senderId": "elena",
+   "text": "Clara. Nunca me llamas «Elena» cuando estás bien. Siempre «pesada».",
+   "next": "c1_37"
+  },
+  "c1_37": {
+   "type": "message",
+   "chatId": "elena",
+   "senderId": "elena",
+   "text": "Algo va mal. Me callo, pero te vigilo.",
+   "next": "c1_40"
+  },
+  "c1_38": {
+   "type": "message",
+   "chatId": "elena",
+   "senderId": "elena",
+   "text": "¿Qué? ¿Por qué me preguntas eso?",
+   "next": "c1_39"
+  },
+  "c1_39": {
+   "type": "message",
+   "chatId": "elena",
+   "senderId": "elena",
+   "text": "Ayer, en el café, me lo contó. Está en el chat. Pero dime: ¿quién eres?",
+   "next": "c1_40"
+  },
+  "c1_40": {
+   "type": "message",
+   "chatId": "redaccion",
+   "senderId": "ricardo",
+   "text": "¿Alguien ha visto a Vega? Cierro a las 8 y su pieza no está en el sistema.",
+   "next": "c1_41"
+  },
+  "c1_41": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "¿Sigues ahí? Abre la nota.",
+   "next": "c1_42"
+  },
+  "c1_42": {
+   "type": "waitFor",
+   "expr": "pin_ok",
+   "chatId": "mateo",
+   "hint": "Investiga el teléfono: Notas → «Caja Fuerte» (PIN). Pista: Fotos (ticket del Café Andén) y el chat «Elena». Nuevas respuestas al abrirla.",
+   "next": "c1_43"
+  },
+  "c1_43": {
+   "type": "choice",
+   "chatId": "mateo",
+   "options": [
+    {
+     "text": "He abierto la Caja Fuerte. Había una nota para ti.",
+     "setFlags": {
+      "share_pin": "direct"
+     },
+     "next": "c1_44"
+    },
+    {
+     "text": "Mesa y minutos. Así abrí la nota. ¿Quién te dijo esa regla?",
+     "setFlags": {
+      "share_pin": "rule"
+     },
+     "next": "c1_46"
+    },
+    {
+     "text": "Primero dime tú: ¿qué esperas que haya en esa nota?",
+     "setFlags": {
+      "share_pin": "probe"
+     },
+     "next": "c1_48"
+    }
+   ]
+  },
+  "c1_44": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "…",
+   "next": "c1_45"
+  },
+  "c1_45": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Entonces sabes cómo piensa Clara. Eso es más de lo que sé de ti.",
+   "next": "c1_50"
+  },
+  "c1_46": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Nadie. La deduje yo hace meses.",
+   "next": "c1_47"
+  },
+  "c1_47": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Lo que no sabía es que se la había contado a alguien.",
+   "next": "c1_50"
+  },
+  "c1_48": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "El Archivo Cero. Y una nota de voz.",
+   "next": "c1_49"
+  },
+  "c1_49": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Si has llegado a leerla, ya lo sabes.",
+   "next": "c1_50"
+  },
+  "c1_50": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "",
+   "audioId": "voz_clara",
+   "next": "c1_51"
+  },
+  "c1_51": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Está rota. Es lo último que supe de ella.",
+   "next": "c1_52"
+  },
+  "c1_52": {
+   "type": "triggerPuzzle",
+   "puzzleId": "audio",
+   "next": "c1_53"
+  },
+  "c1_53": {
+   "type": "choice",
+   "chatId": "mateo",
+   "options": [
+    {
+     "text": "Voy a intentar limpiarla.",
+     "setFlags": {
+      "audio_try": "yes"
+     },
+     "next": "c1_54"
+    },
+    {
+     "text": "La he oído: solo estática.",
+     "setFlags": {
+      "audio_try": "static"
+     },
+     "next": "c1_56"
+    },
+    {
+     "text": "¿Por qué te la mandó a ti y no a Elena?",
+     "setFlags": {
+      "audio_try": "why"
+     },
+     "next": "c1_58"
+    }
+   ]
+  },
+  "c1_54": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "En el móvil hay una app de Herramientas. Clara la usaba para esto.",
+   "next": "c1_55"
+  },
+  "c1_55": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Frecuencia y ganancia. Ajusta hasta que se estabilice.",
+   "next": "c1_60"
+  },
+  "c1_56": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Lo sé. Tiene que haber un punto donde se aclara.",
+   "next": "c1_57"
+  },
+  "c1_57": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Hay un limpiador en Herramientas. Pruébalo.",
+   "next": "c1_60"
+  },
+  "c1_58": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Porque a Elena no la quería cerca de esto.",
+   "next": "c1_59"
+  },
+  "c1_59": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Anda, ábrela y escucha.",
+   "next": "c1_60"
+  },
+  "c1_60": {
+   "type": "unlockChat",
+   "chatId": "sombra",
+   "text": "Número desconocido",
+   "next": "c1_61"
+  },
+  "c1_61": {
+   "type": "message",
+   "chatId": "sombra",
+   "senderId": "sombra",
+   "text": "Deja el teléfono donde lo encontraste.",
+   "next": "c1_62"
+  },
+  "c1_62": {
+   "type": "message",
+   "chatId": "sombra",
+   "senderId": "sombra",
+   "text": "Lo estás tratando mejor de lo que ella lo trató. Pero no eres Clara.",
+   "next": "c1_63"
+  },
+  "c1_63": {
+   "type": "choice",
+   "chatId": "sombra",
+   "options": [
+    {
+     "text": "¿Dónde está Clara?",
+     "setFlags": {
+      "sombra_tone": "asks"
+     },
+     "next": "c1_64"
+    },
+    {
+     "text": "Voy a llamar a la policía.",
+     "setFlags": {
+      "sombra_tone": "threat"
+     },
+     "next": "c1_66"
+    },
+    {
+     "text": "¿Quién eres?",
+     "setFlags": {
+      "sombra_tone": "who"
+     },
+     "next": "c1_68"
+    }
+   ]
+  },
+  "c1_64": {
+   "type": "message",
+   "chatId": "sombra",
+   "senderId": "sombra",
+   "text": "A salvo. Mientras nadie haga ruido.",
+   "next": "c1_65"
+  },
+  "c1_65": {
+   "type": "message",
+   "chatId": "sombra",
+   "senderId": "sombra",
+   "text": "Ese «a salvo» depende de ti.",
+   "next": "c1_70"
+  },
+  "c1_66": {
+   "type": "message",
+   "chatId": "sombra",
+   "senderId": "sombra",
+   "text": "Hazlo. Tardarán veinte minutos. Nosotros, tres.",
+   "next": "c1_67"
+  },
+  "c1_67": {
+   "type": "message",
+   "chatId": "sombra",
+   "senderId": "sombra",
+   "text": "No lo conviertas en una carrera. Clara ya perdió una.",
+   "next": "c1_70"
+  },
+  "c1_68": {
+   "type": "message",
+   "chatId": "sombra",
+   "senderId": "sombra",
+   "text": "Alguien que sabe más de ti que tú mismo.",
+   "next": "c1_69"
+  },
+  "c1_69": {
+   "type": "message",
+   "chatId": "sombra",
+   "senderId": "sombra",
+   "text": "Deja el móvil en la papelera del andén 3.",
+   "next": "c1_70"
+  },
+  "c1_70": {
+   "type": "message",
+   "chatId": "sombra",
+   "senderId": "sombra",
+   "text": "Tienes veinte minutos. Después, iremos nosotros.",
+   "next": "c1_71"
+  },
+  "c1_71": {
+   "type": "systemEvent",
+   "time": "05:34",
+   "battery": 52,
+   "alert": "Rastreo activo: tu posición está siendo triangulada",
+   "delayMs": 900,
+   "next": "c1_72"
+  },
+  "c1_72": {
+   "type": "unlockGallery",
+   "imageId": "captura_sombra",
+   "next": "c1_73"
+  },
+  "c1_73": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Me acaba de llegar algo de Vértice. Te estaban rastreando. Lo sabían todo.",
+   "next": "c1_74"
+  },
+  "c1_74": {
+   "type": "waitFor",
+   "expr": "audio_ok",
+   "chatId": "mateo",
+   "hint": "Herramientas → Limpiador de audio. Ajusta frecuencia y ganancia hasta que la onda se estabilice. Luego podrás contárselo a Mateo.",
+   "next": "c1_75"
+  },
+  "c1_75": {
+   "type": "choice",
+   "chatId": "mateo",
+   "options": [
+    {
+     "text": "He limpiado el audio. Clara dice «Luciérnaga».",
+     "setFlags": {
+      "share_audio": "word"
+     },
+     "next": "c1_76"
+    },
+    {
+     "text": "Clara pide perdón al final. ¿Por qué?",
+     "setFlags": {
+      "share_audio": "sorry"
+     },
+     "next": "c1_78"
+    },
+    {
+     "text": "Dice que Elena no sabe nada y que no la metas.",
+     "setFlags": {
+      "share_audio": "elena"
+     },
+     "next": "c1_80"
+    }
+   ]
+  },
+  "c1_76": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Luciérnaga.",
+   "next": "c1_77"
+  },
+  "c1_77": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Es la palabra con la que nos reconocimos la primera vez. Nadie más podía saberla.",
+   "next": "c1_82"
+  },
+  "c1_78": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Porque me metió en esto. Y no tenía por qué.",
+   "next": "c1_79"
+  },
+  "c1_79": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Pero dijo la palabra, ¿verdad? Dímela.",
+   "next": "c1_82"
+  },
+  "c1_80": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Entonces sácala de esto. Es lo que Clara quiere.",
+   "next": "c1_81"
+  },
+  "c1_81": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Dime la palabra que dice en el audio. Solo esa.",
+   "next": "c1_82"
+  },
+  "c1_82": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Sigue sin explicarme qué haces tú con su móvil. Ni por qué conoces su regla de claves.",
+   "next": "c1_83"
+  },
+  "c1_83": {
+   "type": "choice",
+   "chatId": "mateo",
+   "options": [
+    {
+     "text": "Lo encontré en el andén 3, a las 05:12. Encendido y sin bloqueo.",
+     "setFlags": {
+      "story": "found"
+     },
+     "next": "c1_84"
+    },
+    {
+     "text": "Prefiero no contarte más hasta saber si puedo confiar en ti.",
+     "setFlags": {
+      "story": "guarded"
+     },
+     "next": "c1_86"
+    }
+   ]
+  },
+  "c1_84": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Sin bloqueo. Clara jamás lo dejaba así.",
+   "next": "c1_85"
+  },
+  "c1_85": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Se lo dejó puesto a propósito. Para que alguien lo encontrara.",
+   "next": "c1_88"
+  },
+  "c1_86": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Justo lo que haría Clara.",
+   "next": "c1_87"
+  },
+  "c1_87": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Es raro: me tranquiliza y me asusta a la vez.",
+   "next": "c1_88"
+  },
+  "c1_88": {
+   "type": "message",
+   "chatId": "redaccion",
+   "senderId": "lucia",
+   "text": "Los de gris han vuelto. Están en su mesa otra vez.",
+   "next": "c1_89"
+  },
+  "c1_89": {
+   "type": "message",
+   "chatId": "elena",
+   "senderId": "elena",
+   "text": "Oye… Clara me dijo ayer que guardaba algo «en un sitio que nadie mira». ¿Te suena?",
+   "next": "c1_90"
+  },
+  "c1_90": {
+   "type": "choice",
+   "chatId": "elena",
+   "options": [
+    {
+     "text": "No, pero lo buscaré. ¿Algo más que recuerdes?",
+     "setFlags": {
+      "elena_help": "yes"
+     },
+     "next": "c1_91"
+    },
+    {
+     "text": "Dime todo lo que sepas de lo que investigaba.",
+     "setFlags": {
+      "elena_help": "all"
+     },
+     "next": "c1_93"
+    }
+   ]
+  },
+  "c1_91": {
+   "type": "message",
+   "chatId": "elena",
+   "senderId": "elena",
+   "text": "Habló de una consigna. Y del grupo de los viernes.",
+   "next": "c1_92"
+  },
+  "c1_92": {
+   "type": "message",
+   "chatId": "elena",
+   "senderId": "elena",
+   "text": "Pablo y Nuria no saben nada, ¿vale? Déjalos fuera.",
+   "next": "c1_95"
+  },
+  "c1_93": {
+   "type": "message",
+   "chatId": "elena",
+   "senderId": "elena",
+   "text": "Vértice. La palabra «Vértice» una y otra vez.",
+   "next": "c1_94"
+  },
+  "c1_94": {
+   "type": "message",
+   "chatId": "elena",
+   "senderId": "elena",
+   "text": "Me daba miedo. Y ahora me da más.",
+   "next": "c1_95"
+  },
+  "c1_95": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Escucha. Tengo el Archivo Cero. Cuatro bloques. Cifrados con esa palabra.",
+   "next": "c1_96"
+  },
+  "c1_96": {
+   "type": "choice",
+   "chatId": "mateo",
+   "options": [
+    {
+     "text": "¿Por qué debería confiar en ti?",
+     "setFlags": {
+      "m_trust": "ask"
+     },
+     "next": "c1_97"
+    },
+    {
+     "text": "¿Qué es el Archivo Cero, exactamente?",
+     "setFlags": {
+      "m_trust": "what"
+     },
+     "next": "c1_99"
+    },
+    {
+     "text": "¿Estás solo? ¿Alguien te sigue?",
+     "setFlags": {
+      "m_trust": "safe"
+     },
+     "next": "c1_101"
+    }
+   ]
+  },
+  "c1_97": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Porque soy el único que te puede dar el archivo.",
+   "next": "c1_98"
+  },
+  "c1_98": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Y porque yo también quiero que vuelva.",
+   "next": "c1_103"
+  },
+  "c1_99": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Todo lo que Vértice no quiere que se sepa.",
+   "next": "c1_100"
+  },
+  "c1_100": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Cuatro bloques y una palabra. Si alguien lo abre, esto se acaba.",
+   "next": "c1_103"
+  },
+  "c1_101": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "No lo sé. Miro cada esquina del bar.",
+   "next": "c1_102"
+  },
+  "c1_102": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Si me ven, se acabó.",
+   "next": "c1_103"
+  },
+  "c1_103": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Dime con quién hablo. Y no me mientas: esto mata gente.",
+   "next": "c1_104"
+  },
+  "c1_104": {
+   "type": "choice",
+   "chatId": "mateo",
+   "options": [
+    {
+     "text": "No soy Clara. Encontré su móvil. Pero sé la palabra y quiero ayudarte a encontrarla.",
+     "setFlags": {
+      "cap1": "A"
+     },
+     "next": "c1_105"
+    },
+    {
+     "text": "Soy Clara. Luciérnaga. Dame el Archivo Cero, Mateo. Ya.",
+     "setFlags": {
+      "cap1": "B"
+     },
+     "next": "c1_107"
+    }
+   ]
+  },
+  "c1_105": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "…",
+   "next": "c1_106"
+  },
+  "c1_106": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Lo sabía. Pero decírmelo es lo único que nadie de Vértice habría hecho.",
+   "next": "c1_109"
+  },
+  "c1_107": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "…",
+   "next": "c1_108"
+  },
+  "c1_108": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Vale, Clara. Hay algo en tu forma de escribir que no encaja. Pero no me queda otra.",
+   "next": "c1_109"
+  },
+  "c1_109": {
+   "type": "condition",
+   "expr": "cap1=='A'",
+   "then": "c1_110",
+   "else": "c1_112"
+  },
+  "c1_110": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Te creo. Si me traicionas, me matas.",
+   "next": "c1_111"
+  },
+  "c1_111": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Te mando el Archivo en cuanto tenga cobertura estable.",
+   "next": "c1_114"
+  },
+  "c1_112": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Te lo mando por partes. Y cuando acabe, me explicas por qué has tardado dos horas en contestarme.",
+   "next": "c1_113"
+  },
+  "c1_113": {
+   "type": "message",
+   "chatId": "mateo",
+   "senderId": "mateo",
+   "text": "Cobertura estable en cinco minutos.",
+   "next": "c1_114"
+  },
+  "c1_114": {
+   "type": "systemEvent",
+   "time": "05:55",
+   "battery": 47,
+   "delayMs": 1500,
+   "next": "c1_115"
+  },
+  "c1_115": {
+   "type": "condition",
+   "expr": "cap1=='A'",
+   "then": "end1_A",
+   "else": "end1_B"
+  },
+  "end1_A": {
+   "type": "chapterEnd",
+   "chapter": 1,
+   "summary": [
+    "Le dijiste la verdad a Mateo: eres un desconocido con el móvil de Clara.",
+    "La palabra clave es LUCIÉRNAGA. El Archivo Cero está en camino.",
+    "Sombra ya sabe que no eres Clara y te rastrea."
+   ]
+  },
+  "end1_B": {
+   "type": "chapterEnd",
+   "chapter": 1,
+   "summary": [
+    "Te hiciste pasar por Clara ante Mateo. Te cree… con dudas.",
+    "La palabra clave es LUCIÉRNAGA. El Archivo Cero está en camino.",
+    "Sombra ya sabe que no eres Clara y te rastrea."
+   ]
+  }
+ }
+}
